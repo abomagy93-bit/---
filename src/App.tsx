@@ -15,7 +15,10 @@ import {
   ChevronLeft,
   ChevronRight,
   Youtube,
-  ZoomIn
+  ZoomIn,
+  Tag,
+  Calendar,
+  Compass
 } from 'lucide-react';
 import { motion, AnimatePresence, useScroll, useSpring, useTransform, useMotionValue } from 'motion/react';
 
@@ -28,12 +31,15 @@ interface Book {
   title: Record<Language, string>;
   image: string;
   year: string;
+  tag: string;
+  alt: Record<Language, string>;
 }
 
 interface ImagePreview {
   url: string;
   title: string;
   year?: string;
+  tag?: string;
   alt: string;
 }
 
@@ -42,39 +48,67 @@ const BOOKS: Book[] = [
     id: 'mathal-1',
     title: { ar: 'مثل نوره ١', en: "Parable of God's Light 1" },
     image: 'https://i.ibb.co/cSrXvp6d/20250126-071709.jpg',
-    year: '2022'
+    year: '2022',
+    tag: '#مثل_نوره #العلم_والإيمان',
+    alt: {
+      ar: 'غلاف كتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Book cover of 'Parable of God's Light 1' by Kareem Ashmawy"
+    }
   },
   {
     id: 'mathal-2',
     title: { ar: 'مثل نوره ٢', en: "Parable of God's Light 2" },
     image: 'https://i.ibb.co/Y4pXxvqm/20260118-084925.png',
-    year: '2023'
+    year: '2023',
+    tag: '#مثل_نوره_2 #أبحاث_قرآنية',
+    alt: {
+      ar: 'غلاف كتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Book cover of 'Parable of God's Light 2' by Kareem Ashmawy"
+    }
   },
   {
     id: 'mohammadim',
     title: { ar: 'محمديم', en: 'Mohammadim' },
     image: 'https://i.ibb.co/pjSTZdWX/20260206-112809.jpg',
-    year: '2024'
+    year: '2024',
+    tag: '#محمديم #السيرة_والنبوة',
+    alt: {
+      ar: 'غلاف كتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Book cover of 'Mohammadim' by Kareem Ashmawy"
+    }
   },
   {
     id: 'asrar-almihrab',
     title: { ar: 'أسرار المحراب', en: 'Secrets of Al-Mihrab' },
     image: 'https://i.ibb.co/bjM3gzHk/1787404945252.jpg',
-    year: '2025'
+    year: '2025',
+    tag: '#أسرار_المحراب #روحانيات',
+    alt: {
+      ar: 'غلاف كتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Book cover of 'Secrets of Al-Mihrab' by Kareem Ashmawy"
+    }
   },
   {
     id: 'qissat-tarawm-almasihiyya',
     title: { ar: 'قصة تروم المسيحية', en: 'The Christianization of Rome' },
     image: 'https://i.postimg.cc/Jn9XzndW/file-0000000068e081f48540c5d6af7cc991.png',
-    year: '2025'
+    year: '2025',
+    tag: '#قصة_تروم_المسيحية #تاريخ_الأديان',
+    alt: {
+      ar: 'غلاف كتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Book cover of 'The Christianization of Rome' by Kareem Ashmawy"
+    }
   }
 ];
 
 const TRANSLATIONS = {
   ar: {
     name: 'كريم عشماوي',
-    role: 'مفكر وباحث حر • العلم والإيمان • المدينة المنورة',
-    summary: 'مفكر وباحث حر ، خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان. يستلهم أبحاثه من جوار الحبيب المصطفى بالمدينة المنورة، رابطاً بين بصائر اليقين ومعطيات العصر.',
+    role: 'مفكر وباحث حر • مصري الجنسية • مقيم في المدينة المنورة',
+    nationality: 'مصري الجنسية',
+    birth: 'مواليد 11 يوليو 1993 • نبروه - المنصورة',
+    residence: 'مقيم في المدينة المنورة',
+    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
     books: 'المكتبة',
     blog: 'المدونة',
     radio: 'إذاعة القرآن',
@@ -85,7 +119,7 @@ const TRANSLATIONS = {
     ktobati: 'كتوباتي',
     noorBook: 'نور بوك',
     foulabook: 'فولة بوك',
-    footer: 'جميع الحقوق محفوظة © ٢٠٢٤ كريم عشماوي',
+    footer: 'جميع الحقوق محفوظة © ٢٠٢٦ كريم عشماوي',
     langToggle: 'English',
     visitBlog: 'تصفح المدونة',
     quranFm: 'إذاعة أهل القرآن',
@@ -94,12 +128,16 @@ const TRANSLATIONS = {
     scrollDown: 'مرر للأسفل',
     playlist: 'محاضرات مرئية',
     close: 'إغلاق',
-    enlargeHint: 'انقر لتكبير الصورة'
+    enlargeHint: 'انقر لتكبير الصورة',
+    author: 'المؤلف: كريم عشماوي'
   },
   en: {
     name: 'Karim Ashmawy',
-    role: 'INDEPENDENT THINKER • RESEARCHER • SCIENCE & FAITH',
-    summary: 'Independent thinker and researcher. Modern reflections on the Quran, Sunnah, science, and faith. Inspired by the holy neighborhood of Medina, bridging spiritual insights with contemporary knowledge.',
+    role: 'INDEPENDENT THINKER • EGYPTIAN • RESIDING IN MEDINA',
+    nationality: 'Egyptian Nationality',
+    birth: 'Born July 11, 1993 • Nabaruh, Mansoura',
+    residence: 'Residing in Medina, KSA',
+    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Modern reflections on the Quran, Sunnah, science, and faith.',
     books: 'Library',
     blog: 'The Blog',
     radio: 'Quran Radio',
@@ -110,7 +148,7 @@ const TRANSLATIONS = {
     ktobati: 'Ktobati',
     noorBook: 'Noor Book',
     foulabook: 'Foulabook',
-    footer: 'All Rights Reserved © 2024 Karim Ashmawy',
+    footer: 'All Rights Reserved © 2026 Karim Ashmawy',
     langToggle: 'العربية',
     visitBlog: 'Explore Blog',
     quranFm: 'Ahl Al-Quran FM',
@@ -119,7 +157,8 @@ const TRANSLATIONS = {
     scrollDown: 'Scroll Down',
     playlist: 'Video Lectures',
     close: 'Close',
-    enlargeHint: 'Click to enlarge image'
+    enlargeHint: 'Click to enlarge image',
+    author: 'Author: Kareem Ashmawy'
   }
 };
 
@@ -182,7 +221,7 @@ export default function App() {
         artist: t.name,
         album: t.radioLive,
         artwork: [
-          { src: 'https://i.ibb.co/cSrXvp6d/20250126-071709.jpg', sizes: '512x512', type: 'image/jpeg' }
+          { src: 'https://i.postimg.cc/Jn9XzndW/file-0000000068e081f48540c5d6af7cc991.png', sizes: '512x512', type: 'image/png' }
         ]
       });
 
@@ -244,14 +283,14 @@ export default function App() {
       />
 
       {/* --- NAVIGATION --- */}
-      <nav className="fixed top-0 w-full z-50 px-4 sm:px-8 lg:px-16 py-3 lg:py-4 flex justify-between items-center bg-black/75 backdrop-blur-md border-b border-white/10">
+      <nav className="fixed top-0 w-full z-50 px-4 sm:px-8 lg:px-16 py-3 lg:py-4 flex justify-between items-center bg-black/80 backdrop-blur-md border-b border-white/10">
         <motion.div 
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           className="text-[10px] lg:text-xs font-black italic tracking-tighter cursor-pointer flex items-center gap-2 group"
         >
           <div className="w-5 h-5 rounded-full border border-gold flex items-center justify-center text-[7px] group-hover:bg-gold group-hover:text-black transition-all font-bold text-gold">KA</div>
-          <span className="hidden sm:block uppercase tracking-[0.2em] text-[9px] font-black opacity-80 group-hover:opacity-100 transition-all">{t.name}</span>
+          <span className="hidden sm:block uppercase tracking-[0.2em] text-[9px] font-black opacity-90 group-hover:opacity-100 transition-all">{t.name}</span>
         </motion.div>
 
         <div className="flex items-center gap-4 sm:gap-8">
@@ -261,7 +300,7 @@ export default function App() {
                 <button 
                   key={item.label}
                   onClick={item.onClick}
-                  className="text-[10px] font-bold tracking-[0.25em] uppercase opacity-60 hover:opacity-100 hover:text-gold transition-all flex items-center gap-2 cursor-pointer"
+                  className="text-[10px] font-bold tracking-[0.25em] uppercase opacity-70 hover:opacity-100 hover:text-gold transition-all flex items-center gap-2 cursor-pointer"
                 >
                   {item.icon}
                   {item.label}
@@ -270,7 +309,7 @@ export default function App() {
                 <a 
                   key={item.label}
                   href={item.href}
-                  className="text-[10px] font-bold tracking-[0.25em] uppercase opacity-60 hover:opacity-100 hover:text-gold transition-all flex items-center gap-2"
+                  className="text-[10px] font-bold tracking-[0.25em] uppercase opacity-70 hover:opacity-100 hover:text-gold transition-all flex items-center gap-2"
                 >
                   {item.icon}
                   {item.label}
@@ -347,7 +386,7 @@ export default function App() {
         )}
       </AnimatePresence>
 
-      {/* --- CLEAN IMAGE LIGHTBOX MODAL --- */}
+      {/* --- CLEAN IMAGE LIGHTBOX MODAL WITH FULL META & TAG --- */}
       <AnimatePresence>
         {activePreview && (
           <motion.div
@@ -375,25 +414,33 @@ export default function App() {
               onClick={(e) => e.stopPropagation()}
               className="flex flex-col items-center max-w-lg w-full max-h-[85vh] bg-zinc-950/95 border border-gold/30 rounded-2xl p-5 shadow-2xl overflow-hidden"
             >
-              <div className="relative max-h-[65vh] flex items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-black/60 p-2">
+              <div className="relative max-h-[60vh] flex items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-black/60 p-2">
                 <img 
                   src={activePreview.url} 
                   alt={activePreview.alt} 
                   title={activePreview.title}
-                  className="max-h-[60vh] max-w-full object-contain rounded-lg filter drop-shadow-[0_0_20px_rgba(197,160,89,0.2)]"
+                  className="max-h-[55vh] max-w-full object-contain rounded-lg filter drop-shadow-[0_0_20px_rgba(197,160,89,0.2)]"
                   referrerPolicy="no-referrer"
                 />
               </div>
 
-              <div className="mt-4 text-center">
-                {activePreview.year && (
-                  <span className="text-gold text-[10px] font-black tracking-[0.3em] uppercase block mb-1">
-                    {activePreview.year}
-                  </span>
-                )}
-                <h3 className="text-lg md:text-xl font-black italic tracking-tighter text-white">
+              <div className="mt-4 text-center w-full">
+                <div className="flex flex-wrap items-center justify-center gap-2 mb-2">
+                  {activePreview.year && (
+                    <span className="text-gold text-[10px] font-black tracking-widest uppercase bg-gold/10 px-2 py-0.5 rounded border border-gold/20">
+                      {activePreview.year}
+                    </span>
+                  )}
+                  {activePreview.tag && (
+                    <span className="text-white/70 text-[10px] font-mono tracking-wider bg-white/5 px-2 py-0.5 rounded border border-white/10">
+                      {activePreview.tag}
+                    </span>
+                  )}
+                </div>
+                <h3 className="text-lg md:text-xl font-black italic tracking-tighter text-white mb-1">
                   {activePreview.title}
                 </h3>
+                <p className="text-[11px] text-white/50">{t.author}</p>
               </div>
             </motion.div>
           </motion.div>
@@ -415,7 +462,7 @@ export default function App() {
             >
               <img 
                 src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1400&auto=format&fit=crop" 
-                alt="خلفية ضوئية - كريم عشماوي" 
+                alt="خلفية ضوئية تعبر عن العلم والإيمان - كريم عشماوي" 
                 title="كريم عشماوي - مفكر وباحث حر"
                 className="w-full h-full object-cover lg:object-top opacity-20 grayscale contrast-125"
                 loading="eager"
@@ -451,7 +498,25 @@ export default function App() {
                 <span className="relative z-10">{t.name}</span>
                 <span className="absolute inset-0 text-white/5 blur-sm -translate-y-1 select-none pointer-events-none">{t.name}</span>
               </h1>
+              
               <div className="w-16 h-[1px] bg-gold/40 mx-auto mb-4" />
+              
+              {/* Official Bio & Origin Badges */}
+              <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-5 text-[10px] sm:text-[11px] font-bold">
+                <span className="px-3 py-1 rounded-full bg-gold/10 text-gold border border-gold/30 flex items-center gap-1.5 shadow-sm">
+                  <Compass size={12} />
+                  {t.nationality}
+                </span>
+                <span className="px-3 py-1 rounded-full bg-white/5 text-white/80 border border-white/10 flex items-center gap-1.5 shadow-sm">
+                  <Calendar size={12} />
+                  {t.birth}
+                </span>
+                <span className="px-3 py-1 rounded-full bg-white/5 text-white/80 border border-white/10 flex items-center gap-1.5 shadow-sm">
+                  <MapPin size={12} />
+                  {t.residence}
+                </span>
+              </div>
+
               <p className="max-w-2xl mx-auto text-xs sm:text-base lg:text-lg text-white/85 font-medium leading-relaxed italic no-uppercase mb-6 drop-shadow-xl px-2">
                 {t.summary}
               </p>
@@ -495,7 +560,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* --- LIBRARY SECTION (NATURAL HORIZONTAL SHOWCASE) --- */}
+        {/* --- LIBRARY SECTION (NATURAL HORIZONTAL SHOWCASE WITH IMAGE TAGS & META) --- */}
         <section id="library" className="py-16 lg:py-24 bg-zinc-950/60 backdrop-blur-sm px-4 lg:px-12 overflow-hidden">
           <div className="max-w-7xl mx-auto">
             <div className="flex items-center justify-between mb-8 sm:mb-10">
@@ -525,7 +590,7 @@ export default function App() {
               </div>
             </div>
 
-            {/* Horizontal Books Scroll Container with Natural Compact Cover Sizes */}
+            {/* Horizontal Books Scroll Container with Compact Cover Sizes & Image Tags */}
             <div className="relative">
               <div 
                 ref={libraryScrollRef}
@@ -539,22 +604,24 @@ export default function App() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.08, duration: 0.5 }}
-                    className="snap-center w-44 sm:w-52 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
                     onClick={() => setActivePreview({
                       url: book.image,
                       title: book.title[lang],
                       year: book.year,
-                      alt: `غلاف كتاب ${book.title.ar} - كريم عشماوي`
+                      tag: book.tag,
+                      alt: book.alt[lang]
                     })}
                   >
-                    {/* Compact Natural Book Cover Image */}
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
                     <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
                       <img 
                         src={book.image} 
-                        alt={`غلاف كتاب ${book.title[lang]} - كريم عشماوي`} 
-                        title={`${book.title[lang]} - كريم عشماوي`}
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
                         className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
                         loading="lazy"
+                        itemProp="image"
                         referrerPolicy="no-referrer"
                       />
                       <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
@@ -562,12 +629,21 @@ export default function App() {
                       </div>
                     </div>
 
-                    {/* Book Title & Year */}
-                    <div className="flex flex-col gap-0.5 text-center">
-                      <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
                       <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
                         {book.title[lang]}
                       </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
                     </div>
                   </motion.div>
                 ))}
@@ -780,7 +856,7 @@ export default function App() {
                 <div className="h-[1px] w-full bg-white/10 mb-6" />
                 <div className="flex items-center gap-2 text-white/50 text-[10px] font-bold uppercase tracking-widest">
                   <MapPin size={12} />
-                  Cairo, Egypt
+                  Cairo, Egypt • Medina, KSA
                 </div>
               </div>
             </div>
@@ -807,7 +883,7 @@ export default function App() {
 
             <div className="flex items-center gap-2 text-white/30 text-[10px] font-bold uppercase tracking-widest italic no-uppercase">
               <MapPin size={12} />
-              Cairo, Egypt
+              المدينة المنورة • نبروه (المنصورة)
             </div>
           </div>
 
