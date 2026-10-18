@@ -162,13 +162,44 @@ const TRANSLATIONS = {
   }
 };
 
+const getInitialLanguage = (): Language => {
+  if (typeof window === 'undefined') return 'ar';
+  const pathname = window.location.pathname.toLowerCase();
+  const searchParams = new URLSearchParams(window.location.search);
+  if (pathname === '/en' || pathname.startsWith('/en/') || searchParams.get('lang') === 'en') {
+    return 'en';
+  }
+  return 'ar';
+};
+
 export default function App() {
-  const [lang, setLang] = useState<Language>('ar');
+  const [lang, setLang] = useState<Language>(getInitialLanguage);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activePreview, setActivePreview] = useState<ImagePreview | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const libraryScrollRef = useRef<HTMLDivElement | null>(null);
+
+  const handleLanguageChange = (newLang: Language, e?: React.MouseEvent) => {
+    if (e) {
+      e.preventDefault();
+    }
+    if (newLang === lang) return;
+
+    setLang(newLang);
+    const targetUrl = newLang === 'en' ? '/en' : '/';
+    if (window.location.pathname !== targetUrl) {
+      window.history.pushState({ lang: newLang }, '', targetUrl);
+    }
+  };
+
+  useEffect(() => {
+    const handlePopState = () => {
+      setLang(getInitialLanguage());
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
   
   const { scrollY } = useScroll();
   const scaleX = useSpring(useTransform(scrollY, [0, 5000], [0, 1]), {
@@ -201,7 +232,41 @@ export default function App() {
   useEffect(() => {
     document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
     document.documentElement.lang = lang;
-  }, [lang, isRtl]);
+
+    // Synchronize page title for search engines and browser tabs
+    document.title = lang === 'ar' 
+      ? 'كريم عشماوي - مفكر وباحث حر | الموقع الرسمي'
+      : 'Karim Ashmawy - Independent Thinker & Researcher | Official Website';
+
+    // Synchronize meta description
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute('content', t.summary);
+    }
+
+    // Synchronize canonical link
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) {
+      canonical.setAttribute('href', lang === 'en' ? 'https://kareemashmawy.netlify.app/en' : 'https://kareemashmawy.netlify.app/');
+    }
+
+    // Synchronize OpenGraph tags
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute('content', lang === 'ar' ? 'كريم عشماوي - مفكر وباحث حر' : 'Karim Ashmawy - Independent Thinker & Researcher');
+
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute('content', t.summary);
+
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute('content', lang === 'en' ? 'https://kareemashmawy.netlify.app/en' : 'https://kareemashmawy.netlify.app/');
+
+    // Synchronize Twitter tags
+    const twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.setAttribute('content', lang === 'ar' ? 'كريم عشماوي - مفكر وباحث حر | Kareem Ashmawy' : 'Karim Ashmawy - Independent Thinker & Researcher');
+
+    const twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) twDesc.setAttribute('content', t.summary);
+  }, [lang, isRtl, t]);
 
   // Handle ESC key for image modal
   useEffect(() => {
@@ -318,12 +383,15 @@ export default function App() {
             ))}
           </div>
           
-          <button 
-            onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')}
-            className="nav-pill"
+          <a 
+            href={lang === 'ar' ? '/en' : '/'}
+            onClick={(e) => handleLanguageChange(lang === 'ar' ? 'en' : 'ar', e)}
+            className="nav-pill inline-block cursor-pointer"
+            hrefLang={lang === 'ar' ? 'en' : 'ar'}
+            title={lang === 'ar' ? 'Switch to English' : 'التحويل إلى العربية'}
           >
             {lang === 'ar' ? 'English' : 'العربية'}
-          </button>
+          </a>
           
           {/* Top Separated Radio Button */}
           <motion.button
@@ -382,6 +450,20 @@ export default function App() {
                 </a>
               )
             ))}
+
+            {/* Mobile Menu Language Switcher Link */}
+            <a 
+              href={lang === 'ar' ? '/en' : '/'}
+              onClick={(e) => {
+                handleLanguageChange(lang === 'ar' ? 'en' : 'ar', e);
+                setIsMenuOpen(false);
+              }}
+              className="mt-6 px-6 py-2.5 rounded-full border border-gold/40 text-gold text-sm font-bold tracking-widest uppercase hover:bg-gold hover:text-black transition-all flex items-center gap-2 cursor-pointer"
+              hrefLang={lang === 'ar' ? 'en' : 'ar'}
+              title={lang === 'ar' ? 'Switch to English' : 'التحويل إلى العربية'}
+            >
+              <span>{lang === 'ar' ? 'English Version' : 'النسخة العربية'}</span>
+            </a>
           </motion.div>
         )}
       </AnimatePresence>
