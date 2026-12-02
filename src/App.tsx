@@ -18,7 +18,8 @@ import {
   ZoomIn,
   Tag,
   Calendar,
-  Compass
+  Compass,
+  GraduationCap
 } from 'lucide-react';
 import { motion, AnimatePresence, useScroll, useSpring, useTransform, useMotionValue } from 'motion/react';
 
@@ -33,6 +34,9 @@ interface Book {
   year: string;
   tag: string;
   alt: Record<Language, string>;
+  zenodo: string;
+  width: number;
+  height: number;
 }
 
 interface ImagePreview {
@@ -41,13 +45,19 @@ interface ImagePreview {
   year?: string;
   tag?: string;
   alt: string;
+  zenodo?: string;
+  width?: number;
+  height?: number;
 }
 
 const BOOKS: Book[] = [
   {
     id: 'mathal-1',
     title: { ar: 'مثل نوره ١', en: "Parable of God's Light 1" },
-    image: 'https://i.ibb.co/cSrXvp6d/20250126-071709.jpg',
+    image: '/covers/ar-mn1.jpg',
+    width: 800,
+    height: 1066,
+    zenodo: 'https://doi.org/10.5281/zenodo.24572872',
     year: '2022',
     tag: '#مثل_نوره #العلم_والإيمان',
     alt: {
@@ -58,7 +68,10 @@ const BOOKS: Book[] = [
   {
     id: 'mathal-2',
     title: { ar: 'مثل نوره ٢', en: "Parable of God's Light 2" },
-    image: 'https://i.ibb.co/Y4pXxvqm/20260118-084925.png',
+    image: '/covers/ar-mn2.jpg',
+    width: 800,
+    height: 1116,
+    zenodo: 'https://doi.org/10.5281/zenodo.24572928',
     year: '2023',
     tag: '#مثل_نوره_2 #أبحاث_قرآنية',
     alt: {
@@ -69,7 +82,10 @@ const BOOKS: Book[] = [
   {
     id: 'mohammadim',
     title: { ar: 'محمديم', en: 'Mohammadim' },
-    image: 'https://i.ibb.co/pjSTZdWX/20260206-112809.jpg',
+    image: '/covers/ar-muhammadim.jpg',
+    width: 800,
+    height: 1179,
+    zenodo: 'https://doi.org/10.5281/zenodo.24572946',
     year: '2024',
     tag: '#محمديم #السيرة_والنبوة',
     alt: {
@@ -80,7 +96,10 @@ const BOOKS: Book[] = [
   {
     id: 'asrar-almihrab',
     title: { ar: 'أسرار المحراب', en: 'Secrets of Al-Mihrab' },
-    image: 'https://i.ibb.co/bjM3gzHk/1787404945252.jpg',
+    image: '/covers/ar-asrar.jpg',
+    width: 800,
+    height: 1066,
+    zenodo: 'https://doi.org/10.5281/zenodo.24572962',
     year: '2025',
     tag: '#أسرار_المحراب #روحانيات',
     alt: {
@@ -91,7 +110,10 @@ const BOOKS: Book[] = [
   {
     id: 'qissat-tarawm-almasihiyya',
     title: { ar: 'قصة تروم المسيحية', en: 'The Christianization of Rome' },
-    image: 'https://i.postimg.cc/Jn9XzndW/file-0000000068e081f48540c5d6af7cc991.png',
+    image: '/covers/ar-trom.jpg',
+    width: 434,
+    height: 800,
+    zenodo: 'https://doi.org/10.5281/zenodo.24572997',
     year: '2025',
     tag: '#قصة_تروم_المسيحية #تاريخ_الأديان',
     alt: {
@@ -101,14 +123,105 @@ const BOOKS: Book[] = [
   }
 ];
 
+const BOOKS_EN: Book[] = [
+  {
+    id: 'mathal-1-en',
+    title: { ar: 'مثل نوره ١ (إنجليزي)', en: "Parable of God's Light 1" },
+    image: '/covers/en-mn1.jpg',
+    width: 800,
+    height: 1130,
+    year: '2022',
+    tag: '#EnglishEdition',
+    alt: {
+      ar: 'الغلاف الإنجليزي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "English book cover of 'Parable of God's Light 1' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24572656'
+  },
+  {
+    id: 'mathal-2-en',
+    title: { ar: 'مثل نوره ٢ (إنجليزي)', en: "Parable of God's Light 2" },
+    image: '/covers/en-mn2.jpg',
+    width: 800,
+    height: 1131,
+    year: '2023',
+    tag: '#EnglishEdition',
+    alt: {
+      ar: 'الغلاف الإنجليزي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "English book cover of 'Parable of God's Light 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24572686'
+  },
+  {
+    id: 'mohammadim-en',
+    title: { ar: 'محمديم (إنجليزي)', en: 'Mohammadim' },
+    image: '/covers/en-muhammadim.jpg',
+    width: 800,
+    height: 1131,
+    year: '2024',
+    tag: '#EnglishEdition',
+    alt: {
+      ar: 'الغلاف الإنجليزي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "English book cover of 'Mohammadim' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24572525'
+  },
+  {
+    id: 'asrar-almihrab-en',
+    title: { ar: 'أسرار المحراب (إنجليزي)', en: 'Secrets of Al-Mihrab' },
+    image: '/covers/en-asrar.jpg',
+    width: 800,
+    height: 1131,
+    year: '2025',
+    tag: '#EnglishEdition',
+    alt: {
+      ar: 'الغلاف الإنجليزي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "English book cover of 'Secrets of Al-Mihrab' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24572734'
+  },
+  {
+    id: 'qissat-tarawm-en',
+    title: { ar: 'قصة تروم المسيحية (إنجليزي)', en: 'The Christianization of Rome' },
+    image: '/covers/en-trom.jpg',
+    width: 800,
+    height: 1131,
+    year: '2025',
+    tag: '#EnglishEdition',
+    alt: {
+      ar: 'الغلاف الإنجليزي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "English book cover of 'The Christianization of Rome' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24572641'
+  }
+];
+
+const MORE_PLATFORMS: { name: string; url: string; icon?: string }[] = [
+  { name: 'ORCID', url: 'https://orcid.org/0009-0001-8776-4091', icon: 'orcid' },
+  { name: 'Zenodo عربي', url: 'https://zenodo.org/communities/kareem-ashmawy', icon: 'zenodo' },
+  { name: 'Zenodo English', url: 'https://zenodo.org/communities/kareem-ashmawy-en', icon: 'zenodo' },
+  { name: 'Zenodo Türkçe', url: 'https://zenodo.org/communities/kareem-ashmawy-tr', icon: 'zenodo' },
+  { name: 'Substack', url: 'https://kareemashmawy.substack.com', icon: 'substack' },
+  { name: 'Gumroad', url: 'https://karimashmawy.gumroad.com', icon: 'gumroad' },
+  { name: 'Ktobati كتوباتي', url: 'https://www.ktobati.com/author/%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%B4%D9%85%D8%A7%D9%88%D9%8A' },
+  { name: 'eKtab إي كتاب', url: 'https://ektab.com/en/authors/kareem-ashmawy-%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%B4%D9%85%D8%A7%D9%88%D9%8A' },
+  { name: 'Noor Book نور بوك', url: 'https://www.noor-book.com/%D9%83%D8%AA%D8%A8-%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%B4%D9%85%D8%A7%D9%88%D9%89-pdf' },
+  { name: 'Foula فولة', url: 'https://foulabook.com/ar/author/%D9%83%D8%AA%D8%A8-%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%B4%D9%85%D8%A7%D9%88%D9%8A-pdf' },
+  { name: 'Goodreads', url: 'https://www.goodreads.com/user/show/193984213', icon: 'goodreads' },
+  { name: 'Tumblr', url: 'https://www.tumblr.com/karimashmawy', icon: 'tumblr' },
+  { name: 'Medium', url: 'https://medium.com/@kareemashmawy', icon: 'medium' },
+  { name: 'Scribd', url: 'https://www.scribd.com/user/902001852/Karim-Ashmawy', icon: 'scribd' },
+  { name: 'Archive.org', url: 'https://archive.org/details/@kareemashmawy', icon: 'internetarchive' },
+];
+
 const TRANSLATIONS = {
   ar: {
     name: 'كريم عشماوي',
-    role: 'مفكر وباحث حر • مصري الجنسية • مقيم في المدينة المنورة',
+    role: 'مفكر وباحث حر • مؤلف خمسة كتب بثلاث لغات • مصري الجنسية • مقيم في المدينة المنورة',
     nationality: 'مصري الجنسية',
     birth: 'مواليد 11 يوليو 1993 • نبروه - المنصورة',
     residence: 'مقيم في المدينة المنورة',
-    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
+    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب بالعربية والإنجليزية والتركية، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
     books: 'المكتبة',
     blog: 'المدونة',
     radio: 'إذاعة القرآن',
@@ -129,15 +242,22 @@ const TRANSLATIONS = {
     playlist: 'محاضرات مرئية',
     close: 'إغلاق',
     enlargeHint: 'انقر لتكبير الصورة',
-    author: 'المؤلف: كريم عشماوي'
+    author: 'المؤلف: كريم عشماوي',
+    morePlatforms: 'المزيد من المنصات',
+    libraryLangs: 'الكتب متوفرة بعدة لغات',
+    readZenodo: 'اقرأ الكتب مجانًا على Zenodo',
+    arEditions: 'الإصدارات العربية',
+    enEditions: 'الإصدارات الإنجليزية',
+    zenodoDoi: 'الأرشفة المعتمدة · Zenodo DOI',
+    orcidProfile: 'الملف الأكاديمي المعتمد ORCID'
   },
   en: {
     name: 'Karim Ashmawy',
-    role: 'INDEPENDENT THINKER • EGYPTIAN • RESIDING IN MEDINA',
+    role: 'INDEPENDENT THINKER • AUTHOR OF FIVE BOOKS IN THREE LANGUAGES • EGYPTIAN • RESIDING IN MEDINA',
     nationality: 'Egyptian Nationality',
     birth: 'Born July 11, 1993 • Nabaruh, Mansoura',
     residence: 'Residing in Medina, KSA',
-    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Modern reflections on the Quran, Sunnah, science, and faith.',
+    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in Arabic, English, and Turkish, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
     books: 'Library',
     blog: 'The Blog',
     radio: 'Quran Radio',
@@ -158,7 +278,14 @@ const TRANSLATIONS = {
     playlist: 'Video Lectures',
     close: 'Close',
     enlargeHint: 'Click to enlarge image',
-    author: 'Author: Kareem Ashmawy'
+    author: 'Author: Kareem Ashmawy',
+    morePlatforms: 'More Platforms',
+    libraryLangs: 'Books available in several languages',
+    readZenodo: 'Read the books free on Zenodo',
+    arEditions: 'Arabic Editions',
+    enEditions: 'English Editions',
+    zenodoDoi: 'Official archive · Zenodo DOI',
+    orcidProfile: 'Verified Academic Profile (ORCID)'
   }
 };
 
@@ -173,6 +300,7 @@ const getInitialLanguage = (): Language => {
 };
 
 export default function App() {
+  const [visitors, setVisitors] = useState<number>(1000);
   const [lang, setLang] = useState<Language>(getInitialLanguage);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -192,6 +320,15 @@ export default function App() {
       window.history.pushState({ lang: newLang }, '', targetUrl);
     }
   };
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('/.netlify/functions/visits', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((d) => { if (!cancelled && d && typeof d.count === 'number') setVisitors(d.count); })
+      .catch(() => {});
+    return () => { cancelled = true; };
+  }, []);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -247,7 +384,7 @@ export default function App() {
     // Synchronize canonical link
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) {
-      canonical.setAttribute('href', lang === 'en' ? 'https://kareemashmawy.netlify.app/en' : 'https://kareemashmawy.netlify.app/');
+      canonical.setAttribute('href', lang === 'en' ? 'https://kareem-ashmawy.netlify.app/en' : 'https://kareem-ashmawy.netlify.app/');
     }
 
     // Synchronize OpenGraph tags
@@ -258,7 +395,7 @@ export default function App() {
     if (ogDesc) ogDesc.setAttribute('content', t.summary);
 
     const ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute('content', lang === 'en' ? 'https://kareemashmawy.netlify.app/en' : 'https://kareemashmawy.netlify.app/');
+    if (ogUrl) ogUrl.setAttribute('content', lang === 'en' ? 'https://kareem-ashmawy.netlify.app/en' : 'https://kareem-ashmawy.netlify.app/');
 
     // Synchronize Twitter tags
     const twTitle = document.querySelector('meta[name="twitter:title"]');
@@ -286,7 +423,7 @@ export default function App() {
         artist: t.name,
         album: t.radioLive,
         artwork: [
-          { src: 'https://i.postimg.cc/Jn9XzndW/file-0000000068e081f48540c5d6af7cc991.png', sizes: '512x512', type: 'image/png' }
+          { src: '/covers/ar-trom.jpg', sizes: '434x800', type: 'image/jpeg' }
         ]
       });
 
@@ -498,7 +635,9 @@ export default function App() {
             >
               <div className="relative max-h-[60vh] flex items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-black/60 p-2">
                 <img 
-                  src={activePreview.url} 
+                  src={activePreview.url}
+                  width={activePreview.width}
+                  height={activePreview.height} 
                   alt={activePreview.alt} 
                   title={activePreview.title}
                   className="max-h-[55vh] max-w-full object-contain rounded-lg filter drop-shadow-[0_0_20px_rgba(197,160,89,0.2)]"
@@ -523,6 +662,18 @@ export default function App() {
                   {activePreview.title}
                 </h3>
                 <p className="text-[11px] text-white/50">{t.author}</p>
+                {activePreview.zenodo && (
+                  <a
+                    href={activePreview.zenodo}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="mt-3 inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gold/10 border border-gold/40 text-gold text-[11px] font-black tracking-widest uppercase hover:bg-gold hover:text-black transition-all"
+                  >
+                    <BookOpen size={12} />
+                    {t.readZenodo}
+                  </a>
+                )}
               </div>
             </motion.div>
           </motion.div>
@@ -543,7 +694,8 @@ export default function App() {
               className="w-full h-full"
             >
               <img 
-                src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1400&auto=format&fit=crop" 
+                src="/img/hero-bg.jpg" 
+                fetchPriority="high"
                 alt="خلفية ضوئية تعبر عن العلم والإيمان - كريم عشماوي" 
                 title="كريم عشماوي - مفكر وباحث حر"
                 className="w-full h-full object-cover lg:object-top opacity-20 grayscale contrast-125"
@@ -573,6 +725,20 @@ export default function App() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
             >
+              <div className="relative w-32 h-32 sm:w-40 sm:h-40 mx-auto mb-6">
+                <div className="absolute -inset-3 rounded-full bg-gold/15 blur-2xl" />
+                <div className="absolute -inset-1.5 rounded-full border border-gold/30" />
+                <img
+                  src="/img/portrait.jpg"
+                  width={720}
+                  height={720}
+                  alt="صورة المفكر والباحث كريم عشماوي"
+                  title="كريم عشماوي - Kareem Ashmawy"
+                  className="relative w-full h-full object-cover rounded-full border-2 border-gold/70 shadow-[0_0_45px_rgba(197,160,89,0.35)]"
+                  loading="eager"
+                  fetchPriority="high"
+                />
+              </div>
               <div className="text-gold text-[10px] sm:text-xs font-black tracking-[0.35em] mb-2 uppercase drop-shadow-glow">
                 {t.role}
               </div>
@@ -605,7 +771,7 @@ export default function App() {
               
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-center items-center">
                 <motion.a
-                  href="https://kareemashmawy.netlify.app"
+                  href="https://karim-ashmawy.netlify.app"
                   target="_blank"
                   rel="noreferrer"
                   whileHover={{ scale: 1.03, boxShadow: "0 0 20px rgba(197, 160, 89, 0.3)" }}
@@ -651,6 +817,12 @@ export default function App() {
                   {t.books}
                 </h2>
                 <div className="w-14 h-1 bg-gold glow-gold mt-2" />
+                <p className="text-[11px] sm:text-xs text-white/50 mt-3 no-uppercase normal-case italic">
+                  {t.libraryLangs} ·{' '}
+                  <a href="https://zenodo.org/communities/kareem-ashmawy" target="_blank" rel="noreferrer" className="text-gold hover:underline">
+                    {t.readZenodo}
+                  </a>
+                </p>
               </div>
 
               {/* Horizontal Scroll Arrows Navigation */}
@@ -673,6 +845,10 @@ export default function App() {
             </div>
 
             {/* Horizontal Books Scroll Container with Compact Cover Sizes & Image Tags */}
+            <div className="flex items-center gap-4 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.arEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
             <div className="relative">
               <div 
                 ref={libraryScrollRef}
@@ -692,13 +868,18 @@ export default function App() {
                       title: book.title[lang],
                       year: book.year,
                       tag: book.tag,
-                      alt: book.alt[lang]
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
                     })}
                   >
                     {/* Compact Natural Book Cover Image with Alt & Meta */}
                     <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
                       <img 
-                        src={book.image} 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
                         alt={book.alt[lang]} 
                         title={`${book.title[lang]} - تأليف كريم عشماوي`}
                         className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
@@ -726,6 +907,94 @@ export default function App() {
                       <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
                         {book.tag}
                       </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            {/* English Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.enEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_EN.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
                     </div>
                   </motion.div>
                 ))}
@@ -795,7 +1064,7 @@ export default function App() {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6">
               {/* Main Blog Entry */}
               <motion.a 
-                href="https://kareemashmawy.netlify.app"
+                href="https://karim-ashmawy.netlify.app"
                 target="_blank"
                 rel="noreferrer"
                 whileHover={{ y: -4 }}
@@ -812,7 +1081,7 @@ export default function App() {
                 </div>
                 <div className="relative z-10">
                   <h3 className="text-3xl sm:text-5xl font-black italic tracking-tighter uppercase mb-2 leading-none">{t.blog}</h3>
-                  <div className="text-[9px] sm:text-[10px] font-black tracking-[0.3em] text-white/40 uppercase">kareemashmawy.netlify.app</div>
+                  <div className="text-[9px] sm:text-[10px] font-black tracking-[0.3em] text-white/40 uppercase">karim-ashmawy.netlify.app</div>
                 </div>
               </motion.a>
 
@@ -877,13 +1146,43 @@ export default function App() {
                 </div>
               </motion.a>
 
+
+            </div>
+
+            {/* More Platforms Chips */}
+            <div className="mt-10">
+              <div className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase mb-4 text-center">{t.morePlatforms}</div>
+              <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-3 max-w-4xl mx-auto">
+                {MORE_PLATFORMS.map((pl) => (
+                  <a
+                    key={pl.name}
+                    href={pl.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="group flex flex-col items-center gap-2.5 p-4 rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md hover:border-gold/50 hover:bg-gold/5 transition-all duration-300 hover:-translate-y-1"
+                  >
+                    <span className="w-11 h-11 rounded-xl bg-black/70 border border-white/10 flex items-center justify-center group-hover:border-gold/40 group-hover:shadow-[0_0_20px_rgba(197,160,89,0.25)] transition-all duration-300">
+                      {pl.icon ? (
+                        <img src={`/brands/${pl.icon}.svg`} alt="" aria-hidden="true" width={20} height={20} className="w-5 h-5" loading="lazy" />
+                      ) : (
+                        <Library size={18} className="text-gold" />
+                      )}
+                    </span>
+                    <span className="text-[10px] font-black tracking-[0.12em] uppercase text-white/60 group-hover:text-gold transition-colors text-center leading-tight">{pl.name}</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            {/* Quran Sites */}
+            <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 max-w-4xl mx-auto">
               {/* Quran Platform Integration */}
               <motion.a 
                 href="https://Quran-elkareem.netlify.app"
                 target="_blank"
                 rel="noreferrer"
                 whileHover={{ y: -4 }}
-                className="md:col-span-6 lg:col-span-4 p-8 rounded-3xl bg-black border border-gold/30 flex flex-col justify-between group overflow-hidden relative min-h-[180px]"
+                className=" p-8 rounded-3xl bg-black border border-gold/30 flex flex-col justify-between group overflow-hidden relative min-h-[180px]"
               >
                 <div className="absolute inset-0 bg-gold/5 opacity-0 group-hover:opacity-100 transition-opacity" />
                 <BookOpen size={32} className="text-gold" />
@@ -901,7 +1200,7 @@ export default function App() {
                 target="_blank"
                 rel="noreferrer"
                 whileHover={{ y: -4 }}
-                className="md:col-span-6 lg:col-span-4 p-8 rounded-3xl border border-gold/10 flex flex-col justify-between group bg-zinc-950/50 min-h-[180px]"
+                className=" p-8 rounded-3xl border border-gold/10 flex flex-col justify-between group bg-zinc-950/50 min-h-[180px]"
               >
                 <Radio size={28} className="text-gold" />
                 <div>
@@ -927,6 +1226,9 @@ export default function App() {
                   </a>
                   <a href="mailto:Karim_ashmawy@hotmail.com" className="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center hover:bg-gold hover:text-black transition-all">
                     <Mail size={18} />
+                  </a>
+                  <a href="https://orcid.org/0009-0001-8776-4091" target="_blank" rel="noreferrer" title={t.orcidProfile} className="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center hover:bg-gold hover:text-black transition-all">
+                    <GraduationCap size={18} />
                   </a>
                 </div>
               </div>
@@ -979,14 +1281,9 @@ export default function App() {
                 <div className="absolute inset-0 bg-gold/5 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity" />
                 <span className="text-[10px] font-black tracking-[0.4em] text-gold uppercase relative z-10">Live Statistics / إحصائيات مباشرة</span>
                 <div className="flex flex-col items-center gap-2 relative z-10">
-                  <img 
-                    src="https://count.getloli.com/get/@karimashmawy_mathal?theme=asoul" 
-                    alt="عداد الزوار المباشر لموقع كريم عشماوي"
-                    title="إحصائيات الزوار المباشرة"
-                    className="h-10 opacity-90 hover:opacity-100 transition-all filter drop-shadow-[0_0_10px_rgba(197,160,89,0.3)]"
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
-                  />
+                  <div className="text-4xl sm:text-5xl font-black tracking-tight bg-gradient-to-t from-gold/60 to-gold bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(197,160,89,0.35)]" aria-live="polite">
+                    {visitors.toLocaleString()}
+                  </div>
                   <div className="text-[9px] font-bold text-white/30 uppercase tracking-[0.2em] mt-1">Unique Visitors Count</div>
                 </div>
              </div>
