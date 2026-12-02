@@ -217,11 +217,11 @@ const MORE_PLATFORMS: { name: string; url: string; icon?: string }[] = [
 const TRANSLATIONS = {
   ar: {
     name: 'كريم عشماوي',
-    role: 'مفكر وباحث حر • مؤلف خمسة كتب بثلاث لغات • مصري الجنسية • مقيم في المدينة المنورة',
+    role: 'مفكر وباحث حر • مؤلف خمسة كتب بعدة لغات • مصري الجنسية • مقيم في المدينة المنورة',
     nationality: 'مصري الجنسية',
     birth: 'مواليد 11 يوليو 1993 • نبروه - المنصورة',
     residence: 'مقيم في المدينة المنورة',
-    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب بالعربية والإنجليزية والتركية، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
+    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب بعدة لغات، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
     books: 'المكتبة',
     blog: 'المدونة',
     radio: 'إذاعة القرآن',
@@ -253,11 +253,11 @@ const TRANSLATIONS = {
   },
   en: {
     name: 'Karim Ashmawy',
-    role: 'INDEPENDENT THINKER • AUTHOR OF FIVE BOOKS IN THREE LANGUAGES • EGYPTIAN • RESIDING IN MEDINA',
+    role: 'INDEPENDENT THINKER • AUTHOR OF FIVE BOOKS IN SEVERAL LANGUAGES • EGYPTIAN • RESIDING IN MEDINA',
     nationality: 'Egyptian Nationality',
     birth: 'Born July 11, 1993 • Nabaruh, Mansoura',
     residence: 'Residing in Medina, KSA',
-    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in Arabic, English, and Turkish, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
+    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in several languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
     books: 'Library',
     blog: 'The Blog',
     radio: 'Quran Radio',
