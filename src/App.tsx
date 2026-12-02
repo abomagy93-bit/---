@@ -770,17 +770,6 @@ export default function App() {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-center items-center">
-                <motion.a
-                  href="https://karim-ashmawy.netlify.app"
-                  target="_blank"
-                  rel="noreferrer"
-                  whileHover={{ scale: 1.03, boxShadow: "0 0 20px rgba(197, 160, 89, 0.3)" }}
-                  whileTap={{ scale: 0.97 }}
-                  className="luxury-button relative overflow-hidden group min-w-[180px] text-xs py-3 px-6"
-                >
-                  <span className="relative z-10">{t.visitBlog}</span>
-                  <div className="absolute inset-0 bg-white/20 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
-                </motion.a>
 
                 <motion.button 
                   whileHover={{ scale: 1.03, boxShadow: "0 0 20px rgba(197, 160, 89, 0.2)" }}
@@ -1099,53 +1088,6 @@ export default function App() {
                   <div className="text-[10px] font-bold text-white/30 uppercase tracking-widest">Research Archive</div>
                 </div>
               </motion.a>
-
-              {/* Ktobati / كتوباتي - Added right after Scribd */}
-              <motion.a 
-                href="https://www.ktobati.com/author/%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%B4%D9%85%D8%A7%D9%88%D9%8A"
-                target="_blank"
-                rel="noreferrer"
-                whileHover={{ y: -4 }}
-                className="md:col-span-6 lg:col-span-4 p-8 rounded-3xl glass-dark border border-gold/20 flex flex-col justify-between group relative overflow-hidden bg-stone-950/80 min-h-[180px]"
-              >
-                <div className="absolute top-0 right-0 w-28 h-28 bg-gold/5 blur-[40px] rounded-full" />
-                <BookIcon size={28} className="text-gold group-hover:scale-110 transition-transform" />
-                <div>
-                  <h4 className="text-xl font-black italic tracking-tighter uppercase mb-1 group-hover:text-gold transition-colors">{t.ktobati}</h4>
-                  <div className="text-[10px] font-bold text-gold/50 uppercase tracking-widest">المكتبة الرقمية • Digital Library</div>
-                </div>
-              </motion.a>
-
-              {/* Noor Book */}
-              <motion.a 
-                href="https://www.noor-book.com/%D9%83%D8%AA%D8%A8-%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%B4%D9%85%D8%A7%D9%88%D9%89-pdf"
-                target="_blank"
-                rel="noreferrer"
-                whileHover={{ y: -4 }}
-                className="md:col-span-6 lg:col-span-4 p-8 rounded-3xl glass-dark border border-white/5 flex flex-col justify-between group min-h-[180px]"
-              >
-                <BookIcon size={28} className="text-white/40 group-hover:text-gold transition-colors" />
-                <div>
-                  <h4 className="text-xl font-black italic tracking-tighter uppercase mb-1">{t.noorBook}</h4>
-                  <div className="text-[10px] font-bold text-white/30 uppercase tracking-widest">Regional Library</div>
-                </div>
-              </motion.a>
-
-              {/* Foulabook */}
-              <motion.a 
-                href="https://foulabook.com/ar/author/%D9%83%D8%AA%D8%A8-%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%B4%D9%85%D8%A7%D9%88%D9%8A-pdf"
-                target="_blank"
-                rel="noreferrer"
-                whileHover={{ y: -4 }}
-                className="md:col-span-6 lg:col-span-4 p-8 rounded-3xl glass-dark border border-white/5 flex flex-col justify-between group min-h-[180px]"
-              >
-                <BookIcon size={28} className="text-white/40 group-hover:text-gold transition-colors" />
-                <div>
-                  <h4 className="text-xl font-black italic tracking-tighter uppercase mb-1">{t.foulabook}</h4>
-                  <div className="text-[10px] font-bold text-white/30 uppercase tracking-widest">Community Library</div>
-                </div>
-              </motion.a>
-
 
             </div>
 
