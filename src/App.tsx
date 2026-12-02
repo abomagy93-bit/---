@@ -1249,11 +1249,11 @@ export default function App() {
       </main>
 
       {/* --- FOOTER --- */}
-      <footer id="footer" className="bg-matte-black pt-24 pb-16 border-t border-white/10 relative overflow-hidden">
+      <footer id="footer" className="bg-matte-black pt-16 pb-10 border-t border-white/10 relative overflow-hidden">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[400px] bg-gold/5 blur-[180px] pointer-events-none" />
         
         <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
-          <div className="flex flex-col lg:flex-row justify-between items-center lg:items-start gap-10 mb-24">
+          <div className="flex flex-col lg:flex-row justify-between items-center lg:items-start gap-10 mb-10">
             <div className="text-center lg:text-left rtl:lg:text-right">
               <div className="text-4xl sm:text-5xl lg:text-6xl font-black italic tracking-tighter uppercase mb-2">{t.name}</div>
               <div className="text-gold text-[10px] sm:text-xs font-bold tracking-[0.3em] uppercase">{t.role}</div>
@@ -1271,8 +1271,8 @@ export default function App() {
             </div>
           </div>
 
-          <div className="flex flex-col items-center gap-8">
-             <div className="text-[80px] sm:text-[140px] lg:text-[20vw] font-black italic tracking-tighter opacity-[0.03] leading-[0.7] select-none text-center mix-blend-overlay">
+          <div className="flex flex-col items-center gap-6">
+             <div className="text-[56px] sm:text-[80px] lg:text-[8vw] font-black italic tracking-tighter opacity-[0.03] leading-[0.8] select-none text-center mix-blend-overlay">
                 MATHAL <br /> NURUH
              </div>
              
@@ -1288,7 +1288,7 @@ export default function App() {
                 </div>
              </div>
 
-             <p className="text-[9px] font-bold tracking-[0.4em] text-white/30 uppercase mt-12">{t.footer}</p>
+             <p className="text-[9px] font-bold tracking-[0.4em] text-white/30 uppercase mt-6">{t.footer}</p>
           </div>
         </div>
       </footer>
