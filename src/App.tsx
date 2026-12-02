@@ -197,6 +197,7 @@ const BOOKS_EN: Book[] = [
 ];
 
 const MORE_PLATFORMS: { name: string; url: string; icon?: string }[] = [
+  { name: 'المدونة Blog', url: 'https://karim-ashmawy.netlify.app' },
   { name: 'ORCID', url: 'https://orcid.org/0009-0001-8776-4091', icon: 'orcid' },
   { name: 'Zenodo عربي', url: 'https://zenodo.org/communities/kareem-ashmawy', icon: 'zenodo' },
   { name: 'Zenodo English', url: 'https://zenodo.org/communities/kareem-ashmawy-en', icon: 'zenodo' },
@@ -212,6 +213,7 @@ const MORE_PLATFORMS: { name: string; url: string; icon?: string }[] = [
   { name: 'Medium', url: 'https://medium.com/@kareemashmawy', icon: 'medium' },
   { name: 'Scribd', url: 'https://www.scribd.com/user/902001852/Karim-Ashmawy', icon: 'scribd' },
   { name: 'Archive.org', url: 'https://archive.org/details/@kareemashmawy', icon: 'internetarchive' },
+  { name: 'Anti-christ.netlify.app', url: 'https://anti-christ.netlify.app' },
 ];
 
 const TRANSLATIONS = {
@@ -1050,47 +1052,6 @@ export default function App() {
               <h2 className="text-3xl md:text-5xl lg:text-6xl font-black italic tracking-tighter uppercase">Digital Hub</h2>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6">
-              {/* Main Blog Entry */}
-              <motion.a 
-                href="https://karim-ashmawy.netlify.app"
-                target="_blank"
-                rel="noreferrer"
-                whileHover={{ y: -4 }}
-                className="md:col-span-12 lg:col-span-8 p-8 sm:p-12 rounded-3xl sm:rounded-[2.5rem] bg-stone-900/90 border border-white/10 flex flex-col justify-between group overflow-hidden relative shadow-2xl min-h-[220px]"
-              >
-                <div className="absolute top-0 right-0 w-64 h-64 bg-gold/5 blur-[100px] rounded-full animate-pulse" />
-                <div className="flex justify-between items-start relative z-10 mb-12">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full border border-white/10 flex items-center justify-center bg-black/40 backdrop-blur-md">
-                    <BookOpen size={28} className="text-gold" />
-                  </div>
-                  <div className="p-3 rounded-full border border-white/10 group-hover:bg-gold group-hover:text-black transition-all">
-                    <ArrowUpRight size={22} />
-                  </div>
-                </div>
-                <div className="relative z-10">
-                  <h3 className="text-3xl sm:text-5xl font-black italic tracking-tighter uppercase mb-2 leading-none">{t.blog}</h3>
-                  <div className="text-[9px] sm:text-[10px] font-black tracking-[0.3em] text-white/40 uppercase">karim-ashmawy.netlify.app</div>
-                </div>
-              </motion.a>
-
-              {/* Scribd */}
-              <motion.a 
-                href="https://www.scribd.com/user/902001852/Karim-Ashmawy"
-                target="_blank"
-                rel="noreferrer"
-                whileHover={{ y: -4 }}
-                className="md:col-span-6 lg:col-span-4 p-8 rounded-3xl glass-dark border border-white/5 flex flex-col justify-between group min-h-[180px]"
-              >
-                <Library size={28} className="text-gold" />
-                <div>
-                  <h4 className="text-xl font-black italic tracking-tighter uppercase mb-1 group-hover:text-gold transition-colors">{t.scribd}</h4>
-                  <div className="text-[10px] font-bold text-white/30 uppercase tracking-widest">Research Archive</div>
-                </div>
-              </motion.a>
-
-            </div>
-
             {/* More Platforms Chips */}
             <div className="mt-10">
               <div className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase mb-4 text-center">{t.morePlatforms}</div>
@@ -1114,6 +1075,24 @@ export default function App() {
                   </a>
                 ))}
               </div>
+            </div>
+
+            {/* YouTube Channel Card */}
+            <div className="mt-10 max-w-4xl mx-auto">
+              <motion.a
+                href="https://youtube.com/playlist?list=PLGUU_GZ29r2y0lhz9ZXxSUhl8DmCc6YL5"
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ y: -4 }}
+                className="p-8 rounded-3xl border border-gold/20 flex flex-col justify-between group bg-zinc-950/50 min-h-[180px] relative overflow-hidden"
+              >
+                <div className="absolute inset-0 bg-gold/5 opacity-0 group-hover:opacity-100 transition-opacity" />
+                <Youtube size={32} className="text-gold" />
+                <div>
+                  <h4 className="text-2xl font-black italic tracking-tighter uppercase mb-2 text-white leading-tight group-hover:text-gold transition-colors">YouTube</h4>
+                  <div className="text-[10px] font-bold text-gold/50 uppercase tracking-widest">YouTube Channel / سلسلة المحاضرات</div>
+                </div>
+              </motion.a>
             </div>
 
             {/* Quran Sites */}
