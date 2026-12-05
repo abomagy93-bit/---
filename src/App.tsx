@@ -223,7 +223,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Onun Nûrunun Meseli 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24637785'
+    zenodo: 'https://doi.org/10.5281/zenodo.24874669'
   },
   {
     id: 'mohammadim-tr',
@@ -265,7 +265,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Trom Hristiyanlığının Hikâyesi' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24638117'
+    zenodo: 'https://doi.org/10.5281/zenodo.24874535'
   }
 ];
 
@@ -282,7 +282,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'La parábola de su luz 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24780918'
+    zenodo: 'https://doi.org/10.5281/zenodo.24869871'
   },
   {
     id: 'mathal-2-es',
@@ -296,7 +296,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'La parábola de su luz 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24785887'
+    zenodo: 'https://doi.org/10.5281/zenodo.24869752'
   },
   {
     id: 'mohammadim-es',
@@ -310,7 +310,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24797984'
+    zenodo: 'https://doi.org/10.5281/zenodo.24870430'
   },
   {
     id: 'asrar-almihrab-es',
@@ -324,7 +324,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Asrar al-Mihrab' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24791104'
+    zenodo: 'https://doi.org/10.5281/zenodo.24870645'
   },
   {
     id: 'qissat-tarawm-es',
@@ -338,7 +338,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Trom del cristianismo' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24780754'
+    zenodo: 'https://doi.org/10.5281/zenodo.24869575'
   }
 ];
 
@@ -355,7 +355,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Das Gleichnis seines Lichts 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24805582'
+    zenodo: 'https://doi.org/10.5281/zenodo.24869826'
   },
   {
     id: 'mathal-2-de',
@@ -369,7 +369,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Das Gleichnis seines Lichts 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24805574'
+    zenodo: 'https://doi.org/10.5281/zenodo.24870127'
   },
   {
     id: 'mohammadim-de',
@@ -383,7 +383,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24805579'
+    zenodo: 'https://doi.org/10.5281/zenodo.24865533'
   },
   {
     id: 'asrar-almihrab-de',
@@ -397,7 +397,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Die Geheimnisse der Gebetsnische' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24804219'
+    zenodo: 'https://doi.org/10.5281/zenodo.24870541'
   },
   {
     id: 'qissat-tarawm-de',
@@ -411,7 +411,308 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Die Geschichte von Trom, dem Christentum' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24804031'
+    zenodo: 'https://doi.org/10.5281/zenodo.24865164'
+  }
+];
+
+const BOOKS_FR: Book[] = [
+  {
+    id: 'mathal-1-fr',
+    title: { ar: 'مثل نوره ١ (فرنسي)', en: 'La parabole de Sa lumière' },
+    image: '/covers/fr-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#FrenchEdition',
+    alt: {
+      ar: 'الغلاف الفرنسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "French book cover of 'La parabole de Sa lumière' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24866809'
+  },
+  {
+    id: 'mathal-2-fr',
+    title: { ar: 'مثل نوره ٢ (فرنسي)', en: 'La parabole de Sa lumière 2' },
+    image: '/covers/fr-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#FrenchEdition',
+    alt: {
+      ar: 'الغلاف الفرنسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "French book cover of 'La parabole de Sa lumière 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24867869'
+  },
+  {
+    id: 'mohammadim-fr',
+    title: { ar: 'محمديم (فرنسي)', en: 'Muhammadim' },
+    image: '/covers/fr-muhammadim.jpg',
+    width: 800,
+    height: 1036,
+    year: '2024',
+    tag: '#FrenchEdition',
+    alt: {
+      ar: 'الغلاف الفرنسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "French book cover of 'Muhammadim' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24864442'
+  },
+  {
+    id: 'asrar-almihrab-fr',
+    title: { ar: 'أسرار المحراب (فرنسي)', en: 'Les secrets du mihrab' },
+    image: '/covers/fr-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#FrenchEdition',
+    alt: {
+      ar: 'الغلاف الفرنسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "French book cover of 'Les secrets du mihrab' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24873384'
+  },
+  {
+    id: 'qissat-tarawm-fr',
+    title: { ar: 'قصة تروم المسيحية (فرنسي)', en: 'L\'histoire de Trom, le christianisme' },
+    image: '/covers/fr-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#FrenchEdition',
+    alt: {
+      ar: 'الغلاف الفرنسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "French book cover of 'L\'histoire de Trom, le christianisme' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24866622'
+  }
+];
+
+const BOOKS_EL: Book[] = [
+  {
+    id: 'mathal-1-el',
+    title: { ar: 'مثل نوره ١ (يوناني)', en: 'Παραβολή του Φωτός Του' },
+    image: '/covers/el-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#GreekEdition',
+    alt: {
+      ar: 'الغلاف اليوناني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Greek book cover of 'Παραβολή του Φωτός Του' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24866782'
+  },
+  {
+    id: 'mathal-2-el',
+    title: { ar: 'مثل نوره ٢ (يوناني)', en: 'Παραβολή του Φωτός Του 2' },
+    image: '/covers/el-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#GreekEdition',
+    alt: {
+      ar: 'الغلاف اليوناني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Greek book cover of 'Παραβολή του Φωτός Του 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24867928'
+  },
+  {
+    id: 'mohammadim-el',
+    title: { ar: 'محمديم (يوناني)', en: 'Μουχαμαντίμ' },
+    image: '/covers/el-muhammadim.jpg',
+    width: 800,
+    height: 1036,
+    year: '2024',
+    tag: '#GreekEdition',
+    alt: {
+      ar: 'الغلاف اليوناني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Greek book cover of 'Μουχαμαντίμ' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24867058'
+  },
+  {
+    id: 'asrar-almihrab-el',
+    title: { ar: 'أسرار المحراب (يوناني)', en: 'Τα Μυστικά του Μιχράμπ' },
+    image: '/covers/el-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#GreekEdition',
+    alt: {
+      ar: 'الغلاف اليوناني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Greek book cover of 'Τα Μυστικά του Μιχράμπ' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24875935'
+  },
+  {
+    id: 'qissat-tarawm-el',
+    title: { ar: 'قصة تروم المسيحية (يوناني)', en: 'Η ιστορία του Τρομ, του Χριστιανισμού' },
+    image: '/covers/el-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#GreekEdition',
+    alt: {
+      ar: 'الغلاف اليوناني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Greek book cover of 'Η ιστορία του Τρομ, του Χριστιανισμού' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24873090'
+  }
+];
+
+const BOOKS_JA: Book[] = [
+  {
+    id: 'mohammadim-ja',
+    title: { ar: 'محمديم (ياباني)', en: 'ムハンマディーム' },
+    image: '/covers/ja-muhammadim.jpg',
+    width: 800,
+    height: 1036,
+    year: '2024',
+    tag: '#JapaneseEdition',
+    alt: {
+      ar: 'الغلاف الياباني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Japanese book cover of 'ムハンマディーム' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24876331'
+  },
+  {
+    id: 'qissat-tarawm-ja',
+    title: { ar: 'قصة تروم المسيحية (ياباني)', en: 'トロム、キリスト教の物語' },
+    image: '/covers/ja-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#JapaneseEdition',
+    alt: {
+      ar: 'الغلاف الياباني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Japanese book cover of 'トロム、キリスト教の物語' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24869255'
+  }
+];
+
+const BOOKS_HI: Book[] = [
+  {
+    id: 'qissat-tarawm-hi',
+    title: { ar: 'قصة تروم المسيحية (هندي)', en: 'त्रोम की कहानी, ईसाइयत' },
+    image: '/covers/hi-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#HindiEdition',
+    alt: {
+      ar: 'الغلاف الهندي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Hindi book cover of 'त्रोम की कहानी, ईसाइयत' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24871646'
+  }
+];
+
+const BOOKS_UR: Book[] = [
+  {
+    id: 'qissat-tarawm-ur',
+    title: { ar: 'قصة تروم المسيحية (أردو)', en: 'ترُوم کی کہانی، عیسائیت' },
+    image: '/covers/ur-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#UrduEdition',
+    alt: {
+      ar: 'الغلاف الأردي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Urdu book cover of 'ترُوم کی کہانی، عیسائیت' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24871766'
+  }
+];
+
+const BOOKS_ZH: Book[] = [
+  {
+    id: 'qissat-tarawm-zh',
+    title: { ar: 'قصة تروم المسيحية (صيني)', en: '特罗姆的基督教故事' },
+    image: '/covers/zh-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#ChineseEdition',
+    alt: {
+      ar: 'الغلاف الصيني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Chinese book cover of '特罗姆的基督教故事' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24871914'
+  }
+];
+
+const BOOKS_RU: Book[] = [
+  {
+    id: 'mathal-1-ru',
+    title: { ar: 'مثل نوره ١ (روسي)', en: 'Подобие Его света. Часть 1' },
+    image: '/covers/ru-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#RussianEdition',
+    alt: {
+      ar: 'الغلاف الروسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Russian book cover of 'Подобие Его света. Часть 1' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24874139'
+  },
+  {
+    id: 'mathal-2-ru',
+    title: { ar: 'مثل نوره ٢ (روسي)', en: 'Подобие Его света. Часть 2' },
+    image: '/covers/ru-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#RussianEdition',
+    alt: {
+      ar: 'الغلاف الروسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Russian book cover of 'Подобие Его света. Часть 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24874070'
+  },
+  {
+    id: 'mohammadim-ru',
+    title: { ar: 'محمديم (روسي)', en: 'Мухаммадим' },
+    image: '/covers/ru-muhammadim.jpg',
+    width: 800,
+    height: 1036,
+    year: '2024',
+    tag: '#RussianEdition',
+    alt: {
+      ar: 'الغلاف الروسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Russian book cover of 'Мухаммадим' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24874176'
+  },
+  {
+    id: 'asrar-almihrab-ru',
+    title: { ar: 'أسرار المحراب (روسي)', en: 'Тайны михраба' },
+    image: '/covers/ru-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#RussianEdition',
+    alt: {
+      ar: 'الغلاف الروسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Russian book cover of 'Тайны михраба' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24873833'
+  },
+  {
+    id: 'qissat-tarawm-ru',
+    title: { ar: 'قصة تروم المسيحية (روسي)', en: 'История христианства Трома' },
+    image: '/covers/ru-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#RussianEdition',
+    alt: {
+      ar: 'الغلاف الروسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Russian book cover of 'История христианства Трома' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24876096'
   }
 ];
 
@@ -438,11 +739,11 @@ const MORE_PLATFORMS: { name: string; url: string; icon?: string }[] = [
 const TRANSLATIONS = {
   ar: {
     name: 'كريم عشماوي',
-    role: 'مفكر وباحث حر • مؤلف خمسة كتب بخمس لغات • مصري الجنسية • مقيم في المدينة المنورة',
+    role: 'مفكر وباحث حر • مؤلف خمسة كتب باثنتي عشرة لغة • مصري الجنسية • مقيم في المدينة المنورة',
     nationality: 'مصري الجنسية',
     birth: 'مواليد 11 يوليو 1993 • نبروه - المنصورة',
     residence: 'مقيم في المدينة المنورة',
-    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب بخمس لغات، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
+    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب باثنتي عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
     books: 'المكتبة',
     blog: 'المدونة',
     radio: 'إذاعة القرآن',
@@ -465,23 +766,30 @@ const TRANSLATIONS = {
     enlargeHint: 'انقر لتكبير الصورة',
     author: 'المؤلف: كريم عشماوي',
     morePlatforms: 'المزيد من المنصات',
-    libraryLangs: 'الكتب متوفرة بخمس لغات',
+    libraryLangs: 'الكتب متوفرة باثنتي عشرة لغة',
     readZenodo: 'اقرأ الكتب مجانًا على Zenodo',
     arEditions: 'الإصدارات العربية',
     enEditions: 'الإصدارات الإنجليزية',
     trEditions: 'الإصدارات التركية',
     esEditions: 'الإصدارات الإسبانية',
     deEditions: 'الإصدارات الألمانية',
+    frEditions: 'الإصدارات الفرنسية',
+    elEditions: 'الإصدارات اليونانية',
+    ruEditions: 'الإصدارات الروسية',
+    jaEditions: 'الإصدارات اليابانية',
+    hiEditions: 'الإصدارات الهندية',
+    urEditions: 'الإصدارات الأردية',
+    zhEditions: 'الإصدارات الصينية',
     zenodoDoi: 'الأرشفة المعتمدة · Zenodo DOI',
     orcidProfile: 'الملف الأكاديمي المعتمد ORCID'
   },
   en: {
     name: 'Karim Ashmawy',
-    role: 'INDEPENDENT THINKER • AUTHOR OF FIVE BOOKS IN FIVE LANGUAGES • EGYPTIAN • RESIDING IN MEDINA',
+    role: 'INDEPENDENT THINKER • AUTHOR OF FIVE BOOKS IN TWELVE LANGUAGES • EGYPTIAN • RESIDING IN MEDINA',
     nationality: 'Egyptian Nationality',
     birth: 'Born July 11, 1993 • Nabaruh, Mansoura',
     residence: 'Residing in Medina, KSA',
-    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in five languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
+    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in twelve languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
     books: 'Library',
     blog: 'The Blog',
     radio: 'Quran Radio',
@@ -504,13 +812,20 @@ const TRANSLATIONS = {
     enlargeHint: 'Click to enlarge image',
     author: 'Author: Kareem Ashmawy',
     morePlatforms: 'More Platforms',
-    libraryLangs: 'Books available in five languages',
+    libraryLangs: 'Books available in twelve languages',
     readZenodo: 'Read the books free on Zenodo',
     arEditions: 'Arabic Editions',
     enEditions: 'English Editions',
     trEditions: 'Turkish Editions',
     esEditions: 'Spanish Editions',
     deEditions: 'German Editions',
+    frEditions: 'French Editions',
+    elEditions: 'Greek Editions',
+    ruEditions: 'Russian Editions',
+    jaEditions: 'Japanese Editions',
+    hiEditions: 'Hindi Editions',
+    urEditions: 'Urdu Editions',
+    zhEditions: 'Chinese Editions',
     zenodoDoi: 'Official archive · Zenodo DOI',
     orcidProfile: 'Verified Academic Profile (ORCID)'
   }
@@ -1381,6 +1696,853 @@ export default function App() {
                 style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
               >
                 {BOOKS_DE.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* French Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.frEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_FR.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Greek Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.elEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_EL.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Russian Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.ruEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_RU.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Japanese Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.jaEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_JA.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Russian Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.ruEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_RU.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Hindi Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.hiEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_HI.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Russian Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.ruEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_RU.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Urdu Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.urEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_UR.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Russian Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.ruEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_RU.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Chinese Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.zhEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_ZH.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Russian Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.ruEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_RU.map((book, i) => (
                   <motion.div
                     key={book.id}
                     initial={{ opacity: 0, x: 20 }}
