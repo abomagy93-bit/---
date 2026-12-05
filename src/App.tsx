@@ -831,22 +831,36 @@ const TRANSLATIONS = {
   }
 };
 
-type BioLanguage = 'ar' | 'en' | 'tr' | 'zh' | 'hi';
+type BioLanguage = 'ar' | 'en' | 'tr' | 'es' | 'de' | 'fr' | 'el' | 'ru' | 'ja' | 'hi' | 'ur' | 'zh';
 
 const BIO_TEXT: Record<BioLanguage, string> = {
   ar: 'مؤلف ومفكر وباحث مصري، من مواليد 11 يوليو 1993.',
   en: 'Egyptian author, thinker and researcher, born July 11, 1993.',
   tr: 'Mısırlı yazar, düşünür ve araştırmacı, 11 Temmuz 1993 doğumlu.',
-  zh: '埃及作家、思想家与研究者，出生于1993年7月11日。',
-  hi: 'मिस्र के लेखक, विचारक और शोधकर्ता, जन्म 11 जुलाई 1993।'
+  es: 'Autor, pensador e investigador egipcio, nacido el 11 de julio de 1993.',
+  de: 'Ägyptischer Autor, Denker und Forscher, geboren am 11. Juli 1993.',
+  fr: 'Auteur, penseur et chercheur égyptien, né le 11 juillet 1993.',
+  el: 'Αιγύπτιος συγγραφέας, στοχαστής και ερευνητής, γεννημένος στις 11 Ιουλίου 1993.',
+  ru: 'Египетский писатель, мыслитель и исследователь, родился 11 июля 1993 года.',
+  ja: 'エジプトの作家、思想家、研究者。1993年7月11日生まれ。',
+  hi: 'मिस्र के लेखक, विचारक और शोधकर्ता, जन्म 11 जुलाई 1993।',
+  ur: 'مصری مصنف، مفکر اور محقق، پیدائش 11 جولائی 1993۔',
+  zh: '埃及作家、思想家与研究者，出生于1993年7月11日。'
 };
 
 const BIO_LANG_LABELS: { code: BioLanguage; label: string }[] = [
   { code: 'ar', label: 'العربية' },
   { code: 'en', label: 'English' },
   { code: 'tr', label: 'Türkçe' },
-  { code: 'zh', label: '中文' },
-  { code: 'hi', label: 'हिन्दी' }
+  { code: 'es', label: 'Español' },
+  { code: 'de', label: 'Deutsch' },
+  { code: 'fr', label: 'Français' },
+  { code: 'el', label: 'Ελληνικά' },
+  { code: 'ru', label: 'Русский' },
+  { code: 'ja', label: '日本語' },
+  { code: 'hi', label: 'हिन्दी' },
+  { code: 'ur', label: 'اردو' },
+  { code: 'zh', label: '中文' }
 ];
 
 const getInitialLanguage = (): Language => {
@@ -1339,7 +1353,7 @@ export default function App() {
                 ))}
               </div>
 
-              <p dir={bioLang === 'ar' ? 'rtl' : 'ltr'} className="max-w-2xl mx-auto text-xs sm:text-base lg:text-lg text-white/85 font-medium leading-relaxed italic no-uppercase mb-6 drop-shadow-xl px-2">
+              <p dir={(bioLang === 'ar' || bioLang === 'ur') ? 'rtl' : 'ltr'} className="max-w-2xl mx-auto text-xs sm:text-base lg:text-lg text-white/85 font-medium leading-relaxed italic no-uppercase mb-6 drop-shadow-xl px-2">
                 {BIO_TEXT[bioLang]}
               </p>
               
