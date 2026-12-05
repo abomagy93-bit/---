@@ -739,11 +739,11 @@ const MORE_PLATFORMS: { name: string; url: string; icon?: string }[] = [
 const TRANSLATIONS = {
   ar: {
     name: 'كريم عشماوي',
-    role: 'مفكر وباحث حر • مؤلف خمسة كتب باثنتي عشرة لغة • مصري الجنسية • مقيم في المدينة المنورة',
+    role: 'مؤلف ومفكر وباحث • خمسة كتب باثنتي عشرة لغة • مصري الجنسية • مقيم في المدينة المنورة',
     nationality: 'مصري الجنسية',
     birth: 'مواليد 11 يوليو 1993 • نبروه - المنصورة',
     residence: 'مقيم في المدينة المنورة',
-    summary: 'مفكر وباحث حر مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب باثنتي عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
+    summary: 'مؤلف ومفكر وباحث مصري، من مواليد 11 يوليو 1993.',
     books: 'المكتبة',
     blog: 'المدونة',
     radio: 'إذاعة القرآن',
@@ -784,12 +784,12 @@ const TRANSLATIONS = {
     orcidProfile: 'الملف الأكاديمي المعتمد ORCID'
   },
   en: {
-    name: 'Karim Ashmawy',
-    role: 'INDEPENDENT THINKER • AUTHOR OF FIVE BOOKS IN TWELVE LANGUAGES • EGYPTIAN • RESIDING IN MEDINA',
+    name: 'Kareem Ashmawy',
+    role: 'AUTHOR, THINKER & RESEARCHER • FIVE BOOKS IN TWELVE LANGUAGES • EGYPTIAN • RESIDING IN MEDINA',
     nationality: 'Egyptian Nationality',
     birth: 'Born July 11, 1993 • Nabaruh, Mansoura',
     residence: 'Residing in Medina, KSA',
-    summary: 'Egyptian independent thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in twelve languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
+    summary: 'Egyptian author, thinker and researcher, born July 11, 1993.',
     books: 'Library',
     blog: 'The Blog',
     radio: 'Quran Radio',
@@ -800,7 +800,7 @@ const TRANSLATIONS = {
     ktobati: 'Ktobati',
     noorBook: 'Noor Book',
     foulabook: 'Foulabook',
-    footer: 'All Rights Reserved © 2026 Karim Ashmawy',
+    footer: 'All Rights Reserved © 2026 Kareem Ashmawy',
     langToggle: 'العربية',
     visitBlog: 'Explore Blog',
     quranFm: 'Ahl Al-Quran FM',
@@ -831,6 +831,24 @@ const TRANSLATIONS = {
   }
 };
 
+type BioLanguage = 'ar' | 'en' | 'tr' | 'zh' | 'hi';
+
+const BIO_TEXT: Record<BioLanguage, string> = {
+  ar: 'مؤلف ومفكر وباحث مصري، من مواليد 11 يوليو 1993.',
+  en: 'Egyptian author, thinker and researcher, born July 11, 1993.',
+  tr: 'Mısırlı yazar, düşünür ve araştırmacı, 11 Temmuz 1993 doğumlu.',
+  zh: '埃及作家、思想家与研究者，出生于1993年7月11日。',
+  hi: 'मिस्र के लेखक, विचारक और शोधकर्ता, जन्म 11 जुलाई 1993।'
+};
+
+const BIO_LANG_LABELS: { code: BioLanguage; label: string }[] = [
+  { code: 'ar', label: 'العربية' },
+  { code: 'en', label: 'English' },
+  { code: 'tr', label: 'Türkçe' },
+  { code: 'zh', label: '中文' },
+  { code: 'hi', label: 'हिन्दी' }
+];
+
 const getInitialLanguage = (): Language => {
   if (typeof window === 'undefined') return 'ar';
   const pathname = window.location.pathname.toLowerCase();
@@ -844,6 +862,7 @@ const getInitialLanguage = (): Language => {
 export default function App() {
   const [visitors, setVisitors] = useState<number>(1000);
   const [lang, setLang] = useState<Language>(getInitialLanguage);
+  const [bioLang, setBioLang] = useState<BioLanguage>(getInitialLanguage() === 'en' ? 'en' : 'ar');
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activePreview, setActivePreview] = useState<ImagePreview | null>(null);
@@ -857,6 +876,7 @@ export default function App() {
     if (newLang === lang) return;
 
     setLang(newLang);
+    setBioLang(newLang === 'en' ? 'en' : 'ar');
     const targetUrl = newLang === 'en' ? '/en' : '/';
     if (window.location.pathname !== targetUrl) {
       window.history.pushState({ lang: newLang }, '', targetUrl);
@@ -914,8 +934,8 @@ export default function App() {
 
     // Synchronize page title for search engines and browser tabs
     document.title = lang === 'ar' 
-      ? 'كريم عشماوي - مفكر وباحث حر | الموقع الرسمي'
-      : 'Karim Ashmawy - Independent Thinker & Researcher | Official Website';
+      ? 'كريم عشماوي - مؤلف ومفكر وباحث | الموقع الرسمي'
+      : 'Kareem Ashmawy - Author, Thinker & Researcher | Official Website';
 
     // Synchronize meta description
     const metaDescription = document.querySelector('meta[name="description"]');
@@ -931,7 +951,7 @@ export default function App() {
 
     // Synchronize OpenGraph tags
     const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute('content', lang === 'ar' ? 'كريم عشماوي - مفكر وباحث حر' : 'Karim Ashmawy - Independent Thinker & Researcher');
+    if (ogTitle) ogTitle.setAttribute('content', lang === 'ar' ? 'كريم عشماوي - مؤلف ومفكر وباحث' : 'Kareem Ashmawy - Author, Thinker & Researcher');
 
     const ogDesc = document.querySelector('meta[property="og:description"]');
     if (ogDesc) ogDesc.setAttribute('content', t.summary);
@@ -941,7 +961,7 @@ export default function App() {
 
     // Synchronize Twitter tags
     const twTitle = document.querySelector('meta[name="twitter:title"]');
-    if (twTitle) twTitle.setAttribute('content', lang === 'ar' ? 'كريم عشماوي - مفكر وباحث حر | Kareem Ashmawy' : 'Karim Ashmawy - Independent Thinker & Researcher');
+    if (twTitle) twTitle.setAttribute('content', lang === 'ar' ? 'كريم عشماوي - مؤلف ومفكر وباحث | Kareem Ashmawy' : 'Kareem Ashmawy - Author, Thinker & Researcher');
 
     const twDesc = document.querySelector('meta[name="twitter:description"]');
     if (twDesc) twDesc.setAttribute('content', t.summary);
@@ -1239,7 +1259,7 @@ export default function App() {
                 src="/img/hero-bg.jpg" 
                 fetchPriority="high"
                 alt="خلفية ضوئية تعبر عن العلم والإيمان - كريم عشماوي" 
-                title="كريم عشماوي - مفكر وباحث حر"
+                title="كريم عشماوي - مؤلف ومفكر وباحث"
                 className="w-full h-full object-cover lg:object-top opacity-20 grayscale contrast-125"
                 loading="eager"
                 referrerPolicy="no-referrer"
@@ -1307,8 +1327,20 @@ export default function App() {
                 </span>
               </div>
 
-              <p className="max-w-2xl mx-auto text-xs sm:text-base lg:text-lg text-white/85 font-medium leading-relaxed italic no-uppercase mb-6 drop-shadow-xl px-2">
-                {t.summary}
+              <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mb-4">
+                {BIO_LANG_LABELS.map(({ code, label }) => (
+                  <button
+                    key={code}
+                    onClick={() => setBioLang(code)}
+                    className={`px-2.5 py-1 rounded-full text-[10px] sm:text-[11px] font-bold border transition-all duration-300 ${bioLang === code ? 'bg-gold text-black border-gold shadow-glow' : 'bg-white/5 text-white/70 border-white/15 hover:border-gold/50 hover:text-gold'}`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+
+              <p dir={bioLang === 'ar' ? 'rtl' : 'ltr'} className="max-w-2xl mx-auto text-xs sm:text-base lg:text-lg text-white/85 font-medium leading-relaxed italic no-uppercase mb-6 drop-shadow-xl px-2">
+                {BIO_TEXT[bioLang]}
               </p>
               
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-center items-center">
