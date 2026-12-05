@@ -743,7 +743,7 @@ const TRANSLATIONS = {
     nationality: 'مصري الجنسية',
     birth: 'مواليد 11 يوليو 1993 • نبروه - المنصورة',
     residence: 'مقيم في المدينة المنورة',
-    summary: 'مؤلف ومفكر وباحث مصري، من مواليد 11 يوليو 1993.',
+    summary: 'مؤلف ومفكر وباحث مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب باثنتي عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
     books: 'المكتبة',
     blog: 'المدونة',
     radio: 'إذاعة القرآن',
@@ -789,7 +789,7 @@ const TRANSLATIONS = {
     nationality: 'Egyptian Nationality',
     birth: 'Born July 11, 1993 • Nabaruh, Mansoura',
     residence: 'Residing in Medina, KSA',
-    summary: 'Egyptian author, thinker and researcher, born July 11, 1993.',
+    summary: 'Egyptian author, thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in twelve languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
     books: 'Library',
     blog: 'The Blog',
     radio: 'Quran Radio',
@@ -834,18 +834,18 @@ const TRANSLATIONS = {
 type BioLanguage = 'ar' | 'en' | 'tr' | 'es' | 'de' | 'fr' | 'el' | 'ru' | 'ja' | 'hi' | 'ur' | 'zh';
 
 const BIO_TEXT: Record<BioLanguage, string> = {
-  ar: 'مؤلف ومفكر وباحث مصري، من مواليد 11 يوليو 1993.',
-  en: 'Egyptian author, thinker and researcher, born July 11, 1993.',
-  tr: 'Mısırlı yazar, düşünür ve araştırmacı, 11 Temmuz 1993 doğumlu.',
-  es: 'Autor, pensador e investigador egipcio, nacido el 11 de julio de 1993.',
-  de: 'Ägyptischer Autor, Denker und Forscher, geboren am 11. Juli 1993.',
-  fr: 'Auteur, penseur et chercheur égyptien, né le 11 juillet 1993.',
-  el: 'Αιγύπτιος συγγραφέας, στοχαστής και ερευνητής, γεννημένος στις 11 Ιουλίου 1993.',
-  ru: 'Египетский писатель, мыслитель и исследователь, родился 11 июля 1993 года.',
-  ja: 'エジプトの作家、思想家、研究者。1993年7月11日生まれ。',
-  hi: 'मिस्र के लेखक, विचारक और शोधकर्ता, जन्म 11 जुलाई 1993।',
-  ur: 'مصری مصنف، مفکر اور محقق، پیدائش 11 جولائی 1993۔',
-  zh: '埃及作家、思想家与研究者，出生于1993年7月11日。'
+  ar: 'مؤلف ومفكر وباحث مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب باثنتي عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
+  en: 'Egyptian author, thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in twelve languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
+  tr: 'Mısırlı yazar, düşünür ve araştırmacı; 11 Temmuz 1993\'te Nabaruh\'ta (Mansura) doğdu, Medine\'de yaşıyor. On iki dilde beş kitabın yazarı; eserleri Zenodo platformunda uluslararası DOI numaralarıyla belgelenmiş olup akademik profili ORCID\'de doğrulanmıştır. Kur\'an, Sünnet, bilim ve iman üzerine çağdaş düşünce ve tefekkürler.',
+  es: 'Autor, pensador e investigador egipcio, nacido el 11 de julio de 1993 en Nabaruh (Mansura), residente en Medina. Autor de cinco libros en doce idiomas, documentados con DOI internacionales en la plataforma Zenodo, con perfil académico verificado en ORCID. Reflexiones y contemplaciones contemporáneas sobre el Corán, la Sunna, la ciencia y la fe.',
+  de: 'Ägyptischer Autor, Denker und Forscher, geboren am 11. Juli 1993 in Nabaruh (Mansura), lebt in Medina. Autor von fünf Büchern in zwölf Sprachen, dokumentiert mit internationalen DOI-Nummern auf der Plattform Zenodo, mit verifiziertem akademischem Profil auf ORCID. Zeitgenössische Betrachtungen und Reflexionen über Koran, Sunna, Wissenschaft und Glauben.',
+  fr: 'Auteur, penseur et chercheur égyptien, né le 11 juillet 1993 à Nabaruh (Mansoura), résidant à Médine. Auteur de cinq livres en douze langues, documentés par des DOI internationaux sur la plateforme Zenodo, avec un profil académique vérifié sur ORCID. Réflexions et méditations contemporaines sur le Coran, la Sunna, la science et la foi.',
+  el: 'Αιγύπτιος συγγραφέας, στοχαστής και ερευνητής, γεννημένος στις 11 Ιουλίου 1993 στη Ναμπαρούχ (Μανσούρα), διαμένει στη Μεδίνα. Συγγραφέας πέντε βιβλίων σε δώδεκα γλώσσες, τεκμηριωμένων με διεθνείς αριθμούς DOI στην πλατφόρμα Zenodo, με πιστοποιημένο ακαδημαϊκό προφίλ στο ORCID. Σύγχρονοι στοχασμοί και περισυλλογές για το Κοράνι, τη Σούνα, την επιστήμη και την πίστη.',
+  ru: 'Египетский писатель, мыслитель и исследователь, родился 11 июля 1993 года в городе Набарух (Мансура), проживает в Медине. Автор пяти книг на двенадцати языках, задокументированных международными DOI на платформе Zenodo, с подтверждённым академическим профилем ORCID. Современные размышления и созерцания о Коране, Сунне, науке и вере.',
+  ja: 'エジプトの作家、思想家、研究者。1993年7月11日、ナバルーフ(マンスーラ)生まれ、メディナ在住。12言語で5冊の著書があり、Zenodoプラットフォームで国際DOIにより記録され、ORCIDの学術プロフィールが認証されている。クルアーンとスンナ、科学と信仰についての現代的な思索と瞑想。',
+  hi: 'मिस्र के लेखक, विचारक और शोधकर्ता; जन्म 11 जुलाई 1993, नबरुह (मंसूरा), निवास मदीना। बारह भाषाओं में पांच पुस्तकों के लेखक, जो Zenodo मंच पर अंतरराष्ट्रीय DOI के साथ प्रलेखित हैं, तथा ORCID पर सत्यापित शैक्षणिक प्रोफ़ाइल रखते हैं। कुरान, सुन्नत, विज्ञान और आस्था पर समकालीन विचार और चिंतन।',
+  ur: 'مصری مصنف، مفکر اور محقق؛ 11 جولائی 1993 کو نبروہ (منصورہ) میں پیدا ہوئے، مدینہ منورہ میں مقیم ہیں۔ بارہ زبانوں میں پانچ کتب کے مصنف، جو Zenodo پلیٹ فارم پر بین الاقوامی DOI کے ساتھ موثق ہیں، اور ORCID پر تصدیق شدہ تعلیمی پروفائل رکھتے ہیں۔ قرآن و سنت، علم و ایمان پر عصری تاملات و تدبرات۔',
+  zh: '埃及作家、思想家与研究者，1993年7月11日出生于纳巴鲁赫（曼苏拉），现居麦地那。著有十二种语言的五部作品，并在Zenodo平台以国际DOI存档，ORCID学术档案已获认证。其内容为关于《古兰经》、圣训、科学与信仰的当代思考与参悟。'
 };
 
 const BIO_LANG_LABELS: { code: BioLanguage; label: string }[] = [
