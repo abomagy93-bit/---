@@ -126,7 +126,7 @@ const BOOKS: Book[] = [
 const BOOKS_EN: Book[] = [
   {
     id: 'mathal-1-en',
-    title: { ar: "Parable of God's Light 1", en: "Parable of God's Light 1" },
+    title: { ar: "Parable of the God's Light", en: "Parable of the God's Light" },
     image: '/covers/en-mn1.jpg',
     width: 800,
     height: 1130,
@@ -140,7 +140,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'mathal-2-en',
-    title: { ar: "Parable of God's Light 2", en: "Parable of God's Light 2" },
+    title: { ar: "Parable of the God's Light 2", en: "Parable of the God's Light 2" },
     image: '/covers/en-mn2.jpg',
     width: 800,
     height: 1131,
@@ -154,7 +154,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'mohammadim-en',
-    title: { ar: 'Mohammadim', en: 'Mohammadim' },
+    title: { ar: 'Muhammadim', en: 'Muhammadim' },
     image: '/covers/en-muhammadim.jpg',
     width: 800,
     height: 1131,
@@ -168,7 +168,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'asrar-almihrab-en',
-    title: { ar: 'Secrets of Al-Mihrab', en: 'Secrets of Al-Mihrab' },
+    title: { ar: 'Secrets of the Prayer Niche', en: 'Secrets of the Prayer Niche' },
     image: '/covers/en-asrar.jpg',
     width: 800,
     height: 1131,
@@ -182,7 +182,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'qissat-tarawm-en',
-    title: { ar: 'The Christianization of Rome', en: 'The Christianization of Rome' },
+    title: { ar: 'The Story of the Romanization of Christianity', en: 'The Story of the Romanization of Christianity' },
     image: '/covers/en-trom.jpg',
     width: 800,
     height: 1131,
