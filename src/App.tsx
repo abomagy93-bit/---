@@ -223,7 +223,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Onun Nûrunun Meseli 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24874669'
+    zenodo: 'https://doi.org/10.5281/zenodo.24637784'
   },
   {
     id: 'mohammadim-tr',
@@ -237,7 +237,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Muhammadim Kitabı' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24637672'
+    zenodo: 'https://doi.org/10.5281/zenodo.24948371'
   },
   {
     id: 'asrar-almihrab-tr',
@@ -265,7 +265,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Trom Hristiyanlığının Hikâyesi' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24874535'
+    zenodo: 'https://doi.org/10.5281/zenodo.24948482'
   }
 ];
 
@@ -880,7 +880,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'مثل نور او (جلد ۲)' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24908760'
+    zenodo: 'https://doi.org/10.5281/zenodo.24954998'
   },
   {
     id: 'mohammadim-fa',
@@ -939,7 +939,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Подобие Его света. Часть 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24874139'
+    zenodo: 'https://doi.org/10.5281/zenodo.24950746'
   },
   {
     id: 'mathal-2-ru',
@@ -953,7 +953,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Подобие Его света. Часть 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24874070'
+    zenodo: 'https://doi.org/10.5281/zenodo.24952261'
   },
   {
     id: 'mohammadim-ru',
@@ -967,7 +967,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Мухаммадим' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24874176'
+    zenodo: 'https://doi.org/10.5281/zenodo.24950686'
   },
   {
     id: 'asrar-almihrab-ru',
@@ -981,7 +981,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Тайны михраба' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24873833'
+    zenodo: 'https://doi.org/10.5281/zenodo.24954424'
   },
   {
     id: 'qissat-tarawm-ru',
@@ -995,7 +995,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'История христианства Трома' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24876096'
+    zenodo: 'https://doi.org/10.5281/zenodo.24950610'
   }
 ];
 
