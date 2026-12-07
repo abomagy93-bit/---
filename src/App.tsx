@@ -126,7 +126,7 @@ const BOOKS: Book[] = [
 const BOOKS_EN: Book[] = [
   {
     id: 'mathal-1-en',
-    title: { ar: 'مثل نوره ١ (إنجليزي)', en: "Parable of God's Light 1" },
+    title: { ar: "Parable of God's Light 1", en: "Parable of God's Light 1" },
     image: '/covers/en-mn1.jpg',
     width: 800,
     height: 1130,
@@ -140,7 +140,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'mathal-2-en',
-    title: { ar: 'مثل نوره ٢ (إنجليزي)', en: "Parable of God's Light 2" },
+    title: { ar: "Parable of God's Light 2", en: "Parable of God's Light 2" },
     image: '/covers/en-mn2.jpg',
     width: 800,
     height: 1131,
@@ -154,7 +154,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'mohammadim-en',
-    title: { ar: 'محمديم (إنجليزي)', en: 'Mohammadim' },
+    title: { ar: 'Mohammadim', en: 'Mohammadim' },
     image: '/covers/en-muhammadim.jpg',
     width: 800,
     height: 1131,
@@ -168,7 +168,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'asrar-almihrab-en',
-    title: { ar: 'أسرار المحراب (إنجليزي)', en: 'Secrets of Al-Mihrab' },
+    title: { ar: 'Secrets of Al-Mihrab', en: 'Secrets of Al-Mihrab' },
     image: '/covers/en-asrar.jpg',
     width: 800,
     height: 1131,
@@ -182,7 +182,7 @@ const BOOKS_EN: Book[] = [
   },
   {
     id: 'qissat-tarawm-en',
-    title: { ar: 'قصة تروم المسيحية (إنجليزي)', en: 'The Christianization of Rome' },
+    title: { ar: 'The Christianization of Rome', en: 'The Christianization of Rome' },
     image: '/covers/en-trom.jpg',
     width: 800,
     height: 1131,
@@ -199,7 +199,7 @@ const BOOKS_EN: Book[] = [
 const BOOKS_TR: Book[] = [
   {
     id: 'mathal-1-tr',
-    title: { ar: 'مثل نوره ١ (تركي)', en: 'Onun Nûrunun Meseli 1' },
+    title: { ar: 'Onun Nûrunun Meseli 1', en: 'Onun Nûrunun Meseli 1' },
     image: '/covers/tr-mn1.jpg',
     width: 800,
     height: 1132,
@@ -213,7 +213,7 @@ const BOOKS_TR: Book[] = [
   },
   {
     id: 'mathal-2-tr',
-    title: { ar: 'مثل نوره ٢ (تركي)', en: 'Onun Nûrunun Meseli 2' },
+    title: { ar: 'Onun Nûrunun Meseli 2', en: 'Onun Nûrunun Meseli 2' },
     image: '/covers/tr-mn2.jpg',
     width: 800,
     height: 1133,
@@ -227,7 +227,7 @@ const BOOKS_TR: Book[] = [
   },
   {
     id: 'mohammadim-tr',
-    title: { ar: 'محمديم (تركي)', en: 'Muhammadim Kitabı' },
+    title: { ar: 'Muhammadim Kitabı', en: 'Muhammadim Kitabı' },
     image: '/covers/tr-muhammadim.jpg',
     width: 800,
     height: 1036,
@@ -241,7 +241,7 @@ const BOOKS_TR: Book[] = [
   },
   {
     id: 'asrar-almihrab-tr',
-    title: { ar: 'أسرار المحراب (تركي)', en: "Esrâru'l-Mihrâb Kitabı" },
+    title: { ar: "Esrâru'l-Mihrâb Kitabı", en: "Esrâru'l-Mihrâb Kitabı" },
     image: '/covers/tr-asrar.jpg',
     width: 800,
     height: 1133,
@@ -255,7 +255,7 @@ const BOOKS_TR: Book[] = [
   },
   {
     id: 'qissat-tarawm-tr',
-    title: { ar: 'قصة تروم المسيحية (تركي)', en: 'Trom Hristiyanlığının Hikâyesi' },
+    title: { ar: 'Trom Hristiyanlığının Hikâyesi', en: 'Trom Hristiyanlığının Hikâyesi' },
     image: '/covers/tr-trom.jpg',
     width: 800,
     height: 1133,
@@ -272,7 +272,7 @@ const BOOKS_TR: Book[] = [
 const BOOKS_ES: Book[] = [
   {
     id: 'mathal-1-es',
-    title: { ar: 'مثل نوره ١ (إسباني)', en: 'La parábola de su luz 1' },
+    title: { ar: 'La parábola de su luz. Parte 1', en: 'La parábola de su luz. Parte 1' },
     image: '/covers/es-mn1.jpg',
     width: 800,
     height: 1132,
@@ -286,7 +286,7 @@ const BOOKS_ES: Book[] = [
   },
   {
     id: 'mathal-2-es',
-    title: { ar: 'مثل نوره ٢ (إسباني)', en: 'La parábola de su luz 2' },
+    title: { ar: 'La parábola de su luz. Parte 2', en: 'La parábola de su luz. Parte 2' },
     image: '/covers/es-mn2.jpg',
     width: 800,
     height: 1132,
@@ -300,7 +300,7 @@ const BOOKS_ES: Book[] = [
   },
   {
     id: 'mohammadim-es',
-    title: { ar: 'محمديم (إسباني)', en: 'Muhammadim' },
+    title: { ar: 'Muhammadim', en: 'Muhammadim' },
     image: '/covers/es-muhammadim.jpg',
     width: 800,
     height: 1036,
@@ -314,7 +314,7 @@ const BOOKS_ES: Book[] = [
   },
   {
     id: 'asrar-almihrab-es',
-    title: { ar: 'أسرار المحراب (إسباني)', en: 'Asrar al-Mihrab' },
+    title: { ar: 'Asrar al-Mihrab', en: 'Asrar al-Mihrab' },
     image: '/covers/es-asrar.jpg',
     width: 800,
     height: 1132,
@@ -328,7 +328,7 @@ const BOOKS_ES: Book[] = [
   },
   {
     id: 'qissat-tarawm-es',
-    title: { ar: 'قصة تروم المسيحية (إسباني)', en: 'Trom del cristianismo' },
+    title: { ar: 'Trom del cristianismo', en: 'Trom del cristianismo' },
     image: '/covers/es-trom.jpg',
     width: 800,
     height: 1132,
@@ -345,7 +345,7 @@ const BOOKS_ES: Book[] = [
 const BOOKS_DE: Book[] = [
   {
     id: 'mathal-1-de',
-    title: { ar: 'مثل نوره ١ (ألماني)', en: 'Das Gleichnis seines Lichts 1' },
+    title: { ar: 'Das Gleichnis seines Lichts 1', en: 'Das Gleichnis seines Lichts 1' },
     image: '/covers/de-mn1.jpg',
     width: 800,
     height: 1132,
@@ -359,7 +359,7 @@ const BOOKS_DE: Book[] = [
   },
   {
     id: 'mathal-2-de',
-    title: { ar: 'مثل نوره ٢ (ألماني)', en: 'Das Gleichnis seines Lichts 2' },
+    title: { ar: 'Das Gleichnis seines Lichts 2', en: 'Das Gleichnis seines Lichts 2' },
     image: '/covers/de-mn2.jpg',
     width: 800,
     height: 1132,
@@ -373,7 +373,7 @@ const BOOKS_DE: Book[] = [
   },
   {
     id: 'mohammadim-de',
-    title: { ar: 'محمديم (ألماني)', en: 'Muhammadim' },
+    title: { ar: 'Muhammadim', en: 'Muhammadim' },
     image: '/covers/de-muhammadim.jpg',
     width: 800,
     height: 1036,
@@ -387,7 +387,7 @@ const BOOKS_DE: Book[] = [
   },
   {
     id: 'asrar-almihrab-de',
-    title: { ar: 'أسرار المحراب (ألماني)', en: 'Die Geheimnisse der Gebetsnische' },
+    title: { ar: 'Die Geheimnisse der Gebetsnische', en: 'Die Geheimnisse der Gebetsnische' },
     image: '/covers/de-asrar.jpg',
     width: 800,
     height: 1132,
@@ -401,7 +401,7 @@ const BOOKS_DE: Book[] = [
   },
   {
     id: 'qissat-tarawm-de',
-    title: { ar: 'قصة تروم المسيحية (ألماني)', en: 'Die Geschichte von Trom, dem Christentum' },
+    title: { ar: 'Die Geschichte von Trom, dem Christentum', en: 'Die Geschichte von Trom, dem Christentum' },
     image: '/covers/de-trom.jpg',
     width: 800,
     height: 1132,
@@ -418,7 +418,7 @@ const BOOKS_DE: Book[] = [
 const BOOKS_FR: Book[] = [
   {
     id: 'mathal-1-fr',
-    title: { ar: 'مثل نوره ١ (فرنسي)', en: 'La parabole de Sa lumière' },
+    title: { ar: 'La parabole de Sa lumière', en: 'La parabole de Sa lumière' },
     image: '/covers/fr-mn1.jpg',
     width: 800,
     height: 1132,
@@ -432,7 +432,7 @@ const BOOKS_FR: Book[] = [
   },
   {
     id: 'mathal-2-fr',
-    title: { ar: 'مثل نوره ٢ (فرنسي)', en: 'La parabole de Sa lumière 2' },
+    title: { ar: 'La parabole de Sa lumière 2', en: 'La parabole de Sa lumière 2' },
     image: '/covers/fr-mn2.jpg',
     width: 800,
     height: 1132,
@@ -446,7 +446,7 @@ const BOOKS_FR: Book[] = [
   },
   {
     id: 'mohammadim-fr',
-    title: { ar: 'محمديم (فرنسي)', en: 'Muhammadim' },
+    title: { ar: 'Muhammadim', en: 'Muhammadim' },
     image: '/covers/fr-muhammadim.jpg',
     width: 800,
     height: 1036,
@@ -460,7 +460,7 @@ const BOOKS_FR: Book[] = [
   },
   {
     id: 'asrar-almihrab-fr',
-    title: { ar: 'أسرار المحراب (فرنسي)', en: 'Les secrets du mihrab' },
+    title: { ar: 'Les secrets du mihrab', en: 'Les secrets du mihrab' },
     image: '/covers/fr-asrar.jpg',
     width: 800,
     height: 1132,
@@ -474,7 +474,7 @@ const BOOKS_FR: Book[] = [
   },
   {
     id: 'qissat-tarawm-fr',
-    title: { ar: 'قصة تروم المسيحية (فرنسي)', en: 'L\'histoire de Trom, le christianisme' },
+    title: { ar: "L'histoire de Trom, le christianisme", en: "L'histoire de Trom, le christianisme" },
     image: '/covers/fr-trom.jpg',
     width: 800,
     height: 1132,
@@ -491,7 +491,7 @@ const BOOKS_FR: Book[] = [
 const BOOKS_EL: Book[] = [
   {
     id: 'mathal-1-el',
-    title: { ar: 'مثل نوره ١ (يوناني)', en: 'Παραβολή του Φωτός Του' },
+    title: { ar: 'Παραβολή του Φωτός Του', en: 'Παραβολή του Φωτός Του' },
     image: '/covers/el-mn1.jpg',
     width: 800,
     height: 1132,
@@ -505,7 +505,7 @@ const BOOKS_EL: Book[] = [
   },
   {
     id: 'mathal-2-el',
-    title: { ar: 'مثل نوره ٢ (يوناني)', en: 'Παραβολή του Φωτός Του 2' },
+    title: { ar: 'Παραβολή του Φωτός Του 2', en: 'Παραβολή του Φωτός Του 2' },
     image: '/covers/el-mn2.jpg',
     width: 800,
     height: 1132,
@@ -519,7 +519,7 @@ const BOOKS_EL: Book[] = [
   },
   {
     id: 'mohammadim-el',
-    title: { ar: 'محمديم (يوناني)', en: 'Μουχαμαντίμ' },
+    title: { ar: 'Μουχαμαντίμ', en: 'Μουχαμαντίμ' },
     image: '/covers/el-muhammadim.jpg',
     width: 800,
     height: 1036,
@@ -533,7 +533,7 @@ const BOOKS_EL: Book[] = [
   },
   {
     id: 'asrar-almihrab-el',
-    title: { ar: 'أسرار المحراب (يوناني)', en: 'Τα Μυστικά του Μιχράμπ' },
+    title: { ar: 'Τα Μυστικά του Μιχράμπ', en: 'Τα Μυστικά του Μιχράμπ' },
     image: '/covers/el-asrar.jpg',
     width: 800,
     height: 1132,
@@ -547,7 +547,7 @@ const BOOKS_EL: Book[] = [
   },
   {
     id: 'qissat-tarawm-el',
-    title: { ar: 'قصة تروم المسيحية (يوناني)', en: 'Η ιστορία του Τρομ, του Χριστιανισμού' },
+    title: { ar: 'Η ιστορία του Τρομ, του Χριστιανισμού', en: 'Η ιστορία του Τρομ, του Χριστιανισμού' },
     image: '/covers/el-trom.jpg',
     width: 800,
     height: 1132,
@@ -564,7 +564,7 @@ const BOOKS_EL: Book[] = [
 const BOOKS_JA: Book[] = [
   {
     id: 'mathal-1-ja',
-    title: { ar: 'مثل نوره ١ (ياباني)', en: '彼の光の譬え 1' },
+    title: { ar: '彼の光の譬え 1', en: '彼の光の譬え 1' },
     image: '/covers/ja-mn1.jpg',
     width: 800,
     height: 1132,
@@ -578,7 +578,7 @@ const BOOKS_JA: Book[] = [
   },
   {
     id: 'mathal-2-ja',
-    title: { ar: 'مثل نوره ٢ (ياباني)', en: '彼の光の譬え 2' },
+    title: { ar: '彼の光の譬え 2', en: '彼の光の譬え 2' },
     image: '/covers/ja-mn2.jpg',
     width: 800,
     height: 1132,
@@ -592,7 +592,7 @@ const BOOKS_JA: Book[] = [
   },
   {
     id: 'mohammadim-ja',
-    title: { ar: 'محمديم (ياباني)', en: 'ムハンマディーム' },
+    title: { ar: 'ムハンマディーム', en: 'ムハンマディーム' },
     image: '/covers/ja-muhammadim.jpg',
     width: 800,
     height: 1036,
@@ -606,7 +606,7 @@ const BOOKS_JA: Book[] = [
   },
   {
     id: 'asrar-almihrab-ja',
-    title: { ar: 'أسرار المحراب (ياباني)', en: 'ミフラーブの秘密' },
+    title: { ar: 'ミフラーブの秘密', en: 'ミフラーブの秘密' },
     image: '/covers/ja-asrar.jpg',
     width: 800,
     height: 1132,
@@ -620,7 +620,7 @@ const BOOKS_JA: Book[] = [
   },
   {
     id: 'qissat-tarawm-ja',
-    title: { ar: 'قصة تروم المسيحية (ياباني)', en: 'トロム、キリスト教の物語' },
+    title: { ar: 'トロム、キリスト教の物語', en: 'トロム、キリスト教の物語' },
     image: '/covers/ja-trom.jpg',
     width: 800,
     height: 1132,
@@ -637,7 +637,7 @@ const BOOKS_JA: Book[] = [
 const BOOKS_HI: Book[] = [
   {
     id: 'mathal-1-hi',
-    title: { ar: 'مثل نوره ١ (هندي)', en: 'मथल नूरा' },
+    title: { ar: 'मथल नूरा', en: 'मथल नूरा' },
     image: '/covers/hi-mn1.jpg',
     width: 800,
     height: 1132,
@@ -651,7 +651,7 @@ const BOOKS_HI: Book[] = [
   },
   {
     id: 'mathal-2-hi',
-    title: { ar: 'مثل نوره ٢ (هندي)', en: 'मथल नूरा 2' },
+    title: { ar: 'मथल नूरा 2', en: 'मथल नूरा 2' },
     image: '/covers/hi-mn2.jpg',
     width: 800,
     height: 1132,
@@ -665,7 +665,7 @@ const BOOKS_HI: Book[] = [
   },
   {
     id: 'mohammadim-hi',
-    title: { ar: 'محمديم (هندي)', en: 'मुहम्मदीम' },
+    title: { ar: 'मुहम्मदीम', en: 'मुहम्मदीम' },
     image: '/covers/hi-muhammadim.jpg',
     width: 800,
     height: 1132,
@@ -679,7 +679,7 @@ const BOOKS_HI: Book[] = [
   },
   {
     id: 'asrar-almihrab-hi',
-    title: { ar: 'أسرار المحراب (هندي)', en: 'मेहराब के असरार' },
+    title: { ar: 'मेहराब के असरार', en: 'मेहराब के असरार' },
     image: '/covers/hi-asrar.jpg',
     width: 800,
     height: 1132,
@@ -693,7 +693,7 @@ const BOOKS_HI: Book[] = [
   },
   {
     id: 'qissat-tarawm-hi',
-    title: { ar: 'قصة تروم المسيحية (هندي)', en: 'त्रोम की कहानी, ईसाइयत' },
+    title: { ar: 'त्रोम की कहानी, ईसाइयत', en: 'त्रोम की कहानी, ईसाइयत' },
     image: '/covers/hi-trom.jpg',
     width: 800,
     height: 1132,
@@ -710,7 +710,7 @@ const BOOKS_HI: Book[] = [
 const BOOKS_UR: Book[] = [
   {
     id: 'mathal-1-ur',
-    title: { ar: 'مثل نوره ١ (أردو)', en: 'اس کے نور کی مثال 1' },
+    title: { ar: 'اس کے نور کی مثال 1', en: 'اس کے نور کی مثال 1' },
     image: '/covers/ur-mn1.jpg',
     width: 800,
     height: 1132,
@@ -724,7 +724,7 @@ const BOOKS_UR: Book[] = [
   },
   {
     id: 'mathal-2-ur',
-    title: { ar: 'مثل نوره ٢ (أردو)', en: 'اس کے نور کی مثال 2' },
+    title: { ar: 'اس کے نور کی مثال 2', en: 'اس کے نور کی مثال 2' },
     image: '/covers/ur-mn2.jpg',
     width: 800,
     height: 1132,
@@ -738,7 +738,7 @@ const BOOKS_UR: Book[] = [
   },
   {
     id: 'mohammadim-ur',
-    title: { ar: 'محمديم (أردو)', en: 'محمدیم' },
+    title: { ar: 'محمدیم', en: 'محمدیم' },
     image: '/covers/ur-muhammadim.jpg',
     width: 800,
     height: 1132,
@@ -752,7 +752,7 @@ const BOOKS_UR: Book[] = [
   },
   {
     id: 'asrar-almihrab-ur',
-    title: { ar: 'أسرار المحراب (أردو)', en: 'اسرارِ محراب' },
+    title: { ar: 'اسرارِ محراب', en: 'اسرارِ محراب' },
     image: '/covers/ur-asrar.jpg',
     width: 800,
     height: 1132,
@@ -766,7 +766,7 @@ const BOOKS_UR: Book[] = [
   },
   {
     id: 'qissat-tarawm-ur',
-    title: { ar: 'قصة تروم المسيحية (أردو)', en: 'ترُوم کی کہانی، عیسائیت' },
+    title: { ar: 'ترُوم کی کہانی، عیسائیت', en: 'ترُوم کی کہانی، عیسائیت' },
     image: '/covers/ur-trom.jpg',
     width: 800,
     height: 1132,
@@ -783,7 +783,7 @@ const BOOKS_UR: Book[] = [
 const BOOKS_ZH: Book[] = [
   {
     id: 'mathal-1-zh',
-    title: { ar: 'مثل نوره ١ (صيني)', en: '如同努拉' },
+    title: { ar: '如同努拉', en: '如同努拉' },
     image: '/covers/zh-mn1.jpg',
     width: 800,
     height: 1132,
@@ -797,7 +797,7 @@ const BOOKS_ZH: Book[] = [
   },
   {
     id: 'mathal-2-zh',
-    title: { ar: 'مثل نوره ٢ (صيني)', en: '如同努拉 2' },
+    title: { ar: '如同努拉 2', en: '如同努拉 2' },
     image: '/covers/zh-mn2.jpg',
     width: 800,
     height: 1132,
@@ -811,7 +811,7 @@ const BOOKS_ZH: Book[] = [
   },
   {
     id: 'mohammadim-zh',
-    title: { ar: 'محمديم (صيني)', en: '穆罕默迪姆' },
+    title: { ar: '穆罕默迪姆', en: '穆罕默迪姆' },
     image: '/covers/zh-muhammadim.jpg',
     width: 800,
     height: 1132,
@@ -825,7 +825,7 @@ const BOOKS_ZH: Book[] = [
   },
   {
     id: 'asrar-almihrab-zh',
-    title: { ar: 'أسرار المحراب (صيني)', en: '米哈拉布的奥秘' },
+    title: { ar: '米哈拉布的奥秘', en: '米哈拉布的奥秘' },
     image: '/covers/zh-asrar.jpg',
     width: 800,
     height: 1132,
@@ -839,7 +839,7 @@ const BOOKS_ZH: Book[] = [
   },
   {
     id: 'qissat-tarawm-zh',
-    title: { ar: 'قصة تروم المسيحية (صيني)', en: '特罗姆的基督教故事' },
+    title: { ar: '特罗姆的基督教故事', en: '特罗姆的基督教故事' },
     image: '/covers/zh-trom.jpg',
     width: 800,
     height: 1132,
@@ -856,7 +856,7 @@ const BOOKS_ZH: Book[] = [
 const BOOKS_FA: Book[] = [
   {
     id: 'mathal-1-fa',
-    title: { ar: 'مثل نوره ١ (فارسي)', en: 'مثل نور او (جلد ۱)' },
+    title: { ar: 'مثل نور او (جلد ۱)', en: 'مثل نور او (جلد ۱)' },
     image: '/covers/fa-mn1.jpg',
     width: 800,
     height: 1132,
@@ -870,7 +870,7 @@ const BOOKS_FA: Book[] = [
   },
   {
     id: 'mathal-2-fa',
-    title: { ar: 'مثل نوره ٢ (فارسي)', en: 'مثل نور او (جلد ۲)' },
+    title: { ar: 'مثل نور او (جلد ۲)', en: 'مثل نور او (جلد ۲)' },
     image: '/covers/fa-mn2.jpg',
     width: 800,
     height: 1132,
@@ -884,7 +884,7 @@ const BOOKS_FA: Book[] = [
   },
   {
     id: 'mohammadim-fa',
-    title: { ar: 'محمديم (فارسي)', en: 'کتاب محمدیم' },
+    title: { ar: 'کتاب محمدیم', en: 'کتاب محمدیم' },
     image: '/covers/fa-muhammadim.jpg',
     width: 800,
     height: 1132,
@@ -898,7 +898,7 @@ const BOOKS_FA: Book[] = [
   },
   {
     id: 'asrar-almihrab-fa',
-    title: { ar: 'أسرار المحراب (فارسي)', en: 'اسرار محراب' },
+    title: { ar: 'اسرار محراب', en: 'اسرار محراب' },
     image: '/covers/fa-asrar.jpg',
     width: 800,
     height: 1132,
@@ -912,7 +912,7 @@ const BOOKS_FA: Book[] = [
   },
   {
     id: 'qissat-tarawm-fa',
-    title: { ar: 'قصة تروم المسيحية (فارسي)', en: 'داستان ترُم مسیحی' },
+    title: { ar: 'داستان ترُم مسیحی', en: 'داستان ترُم مسیحی' },
     image: '/covers/fa-trom.jpg',
     width: 800,
     height: 1132,
@@ -929,7 +929,7 @@ const BOOKS_FA: Book[] = [
 const BOOKS_RU: Book[] = [
   {
     id: 'mathal-1-ru',
-    title: { ar: 'مثل نوره ١ (روسي)', en: 'Подобие Его света. Часть 1' },
+    title: { ar: 'Подобие Его света. Часть 1', en: 'Подобие Его света. Часть 1' },
     image: '/covers/ru-mn1.jpg',
     width: 800,
     height: 1132,
@@ -943,7 +943,7 @@ const BOOKS_RU: Book[] = [
   },
   {
     id: 'mathal-2-ru',
-    title: { ar: 'مثل نوره ٢ (روسي)', en: 'Подобие Его света. Часть 2' },
+    title: { ar: 'Подобие Его света. Часть 2', en: 'Подобие Его света. Часть 2' },
     image: '/covers/ru-mn2.jpg',
     width: 800,
     height: 1132,
@@ -957,7 +957,7 @@ const BOOKS_RU: Book[] = [
   },
   {
     id: 'mohammadim-ru',
-    title: { ar: 'محمديم (روسي)', en: 'Мухаммадим' },
+    title: { ar: 'Мухаммадим', en: 'Мухаммадим' },
     image: '/covers/ru-muhammadim.jpg',
     width: 800,
     height: 1036,
@@ -971,7 +971,7 @@ const BOOKS_RU: Book[] = [
   },
   {
     id: 'asrar-almihrab-ru',
-    title: { ar: 'أسرار المحراب (روسي)', en: 'Тайны михраба' },
+    title: { ar: 'Тайны михраба', en: 'Тайны михраба' },
     image: '/covers/ru-asrar.jpg',
     width: 800,
     height: 1132,
@@ -985,7 +985,7 @@ const BOOKS_RU: Book[] = [
   },
   {
     id: 'qissat-tarawm-ru',
-    title: { ar: 'قصة تروم المسيحية (روسي)', en: 'История христианства Трома' },
+    title: { ar: 'История христианства Трома', en: 'История христианства Трома' },
     image: '/covers/ru-trom.jpg',
     width: 800,
     height: 1132,
