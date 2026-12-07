@@ -397,7 +397,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Die Geheimnisse der Gebetsnische' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24870541'
+    zenodo: 'https://doi.org/10.5281/zenodo.24895074'
   },
   {
     id: 'qissat-tarawm-de',
@@ -428,7 +428,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'La parabole de Sa lumière' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24866809'
+    zenodo: 'https://doi.org/10.5281/zenodo.24893428'
   },
   {
     id: 'mathal-2-fr',
@@ -442,7 +442,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'La parabole de Sa lumière 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24867869'
+    zenodo: 'https://doi.org/10.5281/zenodo.24892081'
   },
   {
     id: 'mohammadim-fr',
@@ -456,7 +456,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24864442'
+    zenodo: 'https://doi.org/10.5281/zenodo.24892837'
   },
   {
     id: 'asrar-almihrab-fr',
@@ -470,7 +470,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'Les secrets du mihrab' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24873384'
+    zenodo: 'https://doi.org/10.5281/zenodo.24894349'
   },
   {
     id: 'qissat-tarawm-fr',
@@ -484,7 +484,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'L\'histoire de Trom, le christianisme' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24866622'
+    zenodo: 'https://doi.org/10.5281/zenodo.24894141'
   }
 ];
 
@@ -501,7 +501,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Παραβολή του Φωτός Του' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24866782'
+    zenodo: 'https://doi.org/10.5281/zenodo.24896237'
   },
   {
     id: 'mathal-2-el',
@@ -515,7 +515,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Παραβολή του Φωτός Του 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24867928'
+    zenodo: 'https://doi.org/10.5281/zenodo.24896812'
   },
   {
     id: 'mohammadim-el',
@@ -529,7 +529,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Μουχαμαντίμ' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24867058'
+    zenodo: 'https://doi.org/10.5281/zenodo.24895714'
   },
   {
     id: 'asrar-almihrab-el',
@@ -543,7 +543,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Τα Μυστικά του Μιχράμπ' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24875935'
+    zenodo: 'https://doi.org/10.5281/zenodo.24898505'
   },
   {
     id: 'qissat-tarawm-el',
@@ -557,11 +557,39 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Η ιστορία του Τρομ, του Χριστιανισμού' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24873090'
+    zenodo: 'https://doi.org/10.5281/zenodo.24895614'
   }
 ];
 
 const BOOKS_JA: Book[] = [
+  {
+    id: 'mathal-1-ja',
+    title: { ar: 'مثل نوره ١ (ياباني)', en: '彼の光の譬え 1' },
+    image: '/covers/ja-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#JapaneseEdition',
+    alt: {
+      ar: 'الغلاف الياباني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Japanese book cover of '彼の光の譬え 1' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24905365'
+  },
+  {
+    id: 'mathal-2-ja',
+    title: { ar: 'مثل نوره ٢ (ياباني)', en: '彼の光の譬え 2' },
+    image: '/covers/ja-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#JapaneseEdition',
+    alt: {
+      ar: 'الغلاف الياباني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Japanese book cover of '彼の光の譬え 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24905541'
+  },
   {
     id: 'mohammadim-ja',
     title: { ar: 'محمديم (ياباني)', en: 'ムハンマディーム' },
@@ -574,7 +602,21 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'ムハンマディーム' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24876331'
+    zenodo: 'https://doi.org/10.5281/zenodo.24899974'
+  },
+  {
+    id: 'asrar-almihrab-ja',
+    title: { ar: 'أسرار المحراب (ياباني)', en: 'ミフラーブの秘密' },
+    image: '/covers/ja-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#JapaneseEdition',
+    alt: {
+      ar: 'الغلاف الياباني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Japanese book cover of 'ミフラーブの秘密' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24905675'
   },
   {
     id: 'qissat-tarawm-ja',
@@ -588,11 +630,67 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'トロム、キリスト教の物語' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24869255'
+    zenodo: 'https://doi.org/10.5281/zenodo.24900023'
   }
 ];
 
 const BOOKS_HI: Book[] = [
+  {
+    id: 'mathal-1-hi',
+    title: { ar: 'مثل نوره ١ (هندي)', en: 'मथल नूरा' },
+    image: '/covers/hi-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#HindiEdition',
+    alt: {
+      ar: 'الغلاف الهندي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Hindi book cover of 'मथल नूरा' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24891065'
+  },
+  {
+    id: 'mathal-2-hi',
+    title: { ar: 'مثل نوره ٢ (هندي)', en: 'मथल नूरा 2' },
+    image: '/covers/hi-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#HindiEdition',
+    alt: {
+      ar: 'الغلاف الهندي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Hindi book cover of 'मथल नूरा 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24888588'
+  },
+  {
+    id: 'mohammadim-hi',
+    title: { ar: 'محمديم (هندي)', en: 'मुहम्मदीम' },
+    image: '/covers/hi-muhammadim.jpg',
+    width: 800,
+    height: 1132,
+    year: '2024',
+    tag: '#HindiEdition',
+    alt: {
+      ar: 'الغلاف الهندي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Hindi book cover of 'मुहम्मदीम' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24898620'
+  },
+  {
+    id: 'asrar-almihrab-hi',
+    title: { ar: 'أسرار المحراب (هندي)', en: 'मेहराब के असरार' },
+    image: '/covers/hi-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#HindiEdition',
+    alt: {
+      ar: 'الغلاف الهندي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Hindi book cover of 'मेहराब के असरार' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24898816'
+  },
   {
     id: 'qissat-tarawm-hi',
     title: { ar: 'قصة تروم المسيحية (هندي)', en: 'त्रोम की कहानी, ईसाइयत' },
@@ -605,11 +703,67 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'त्रोम की कहानी, ईसाइयत' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24871646'
+    zenodo: 'https://doi.org/10.5281/zenodo.24898745'
   }
 ];
 
 const BOOKS_UR: Book[] = [
+  {
+    id: 'mathal-1-ur',
+    title: { ar: 'مثل نوره ١ (أردو)', en: 'اس کے نور کی مثال 1' },
+    image: '/covers/ur-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#UrduEdition',
+    alt: {
+      ar: 'الغلاف الأردو لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Urdu book cover of 'اس کے نور کی مثال 1' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24905813'
+  },
+  {
+    id: 'mathal-2-ur',
+    title: { ar: 'مثل نوره ٢ (أردو)', en: 'اس کے نور کی مثال 2' },
+    image: '/covers/ur-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#UrduEdition',
+    alt: {
+      ar: 'الغلاف الأردو لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Urdu book cover of 'اس کے نور کی مثال 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24905888'
+  },
+  {
+    id: 'mohammadim-ur',
+    title: { ar: 'محمديم (أردو)', en: 'محمدیم' },
+    image: '/covers/ur-muhammadim.jpg',
+    width: 800,
+    height: 1132,
+    year: '2024',
+    tag: '#UrduEdition',
+    alt: {
+      ar: 'الغلاف الأردو لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Urdu book cover of 'محمدیم' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24905764'
+  },
+  {
+    id: 'asrar-almihrab-ur',
+    title: { ar: 'أسرار المحراب (أردو)', en: 'اسرارِ محراب' },
+    image: '/covers/ur-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#UrduEdition',
+    alt: {
+      ar: 'الغلاف الأردو لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Urdu book cover of 'اسرارِ محراب' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24907779'
+  },
   {
     id: 'qissat-tarawm-ur',
     title: { ar: 'قصة تروم المسيحية (أردو)', en: 'ترُوم کی کہانی، عیسائیت' },
@@ -628,6 +782,62 @@ const BOOKS_UR: Book[] = [
 
 const BOOKS_ZH: Book[] = [
   {
+    id: 'mathal-1-zh',
+    title: { ar: 'مثل نوره ١ (صيني)', en: '如同努拉' },
+    image: '/covers/zh-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#ChineseEdition',
+    alt: {
+      ar: 'الغلاف الصيني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Chinese book cover of '如同努拉' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24891676'
+  },
+  {
+    id: 'mathal-2-zh',
+    title: { ar: 'مثل نوره ٢ (صيني)', en: '如同努拉 2' },
+    image: '/covers/zh-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#ChineseEdition',
+    alt: {
+      ar: 'الغلاف الصيني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Chinese book cover of '如同努拉 2' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24885266'
+  },
+  {
+    id: 'mohammadim-zh',
+    title: { ar: 'محمديم (صيني)', en: '穆罕默迪姆' },
+    image: '/covers/zh-muhammadim.jpg',
+    width: 800,
+    height: 1132,
+    year: '2024',
+    tag: '#ChineseEdition',
+    alt: {
+      ar: 'الغلاف الصيني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Chinese book cover of '穆罕默迪姆' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24899856'
+  },
+  {
+    id: 'asrar-almihrab-zh',
+    title: { ar: 'أسرار المحراب (صيني)', en: '米哈拉布的奥秘' },
+    image: '/covers/zh-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#ChineseEdition',
+    alt: {
+      ar: 'الغلاف الصيني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Chinese book cover of '米哈拉布的奥秘' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24904290'
+  },
+  {
     id: 'qissat-tarawm-zh',
     title: { ar: 'قصة تروم المسيحية (صيني)', en: '特罗姆的基督教故事' },
     image: '/covers/zh-trom.jpg',
@@ -640,6 +850,79 @@ const BOOKS_ZH: Book[] = [
       en: "Chinese book cover of '特罗姆的基督教故事' by Kareem Ashmawy"
     },
     zenodo: 'https://doi.org/10.5281/zenodo.24871914'
+  }
+];
+
+const BOOKS_FA: Book[] = [
+  {
+    id: 'mathal-1-fa',
+    title: { ar: 'مثل نوره ١ (فارسي)', en: 'مثل نور او (جلد ۱)' },
+    image: '/covers/fa-mn1.jpg',
+    width: 800,
+    height: 1132,
+    year: '2022',
+    tag: '#PersianEdition',
+    alt: {
+      ar: 'الغلاف الفارسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Persian book cover of 'مثل نور او (جلد ۱)' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24908955'
+  },
+  {
+    id: 'mathal-2-fa',
+    title: { ar: 'مثل نوره ٢ (فارسي)', en: 'مثل نور او (جلد ۲)' },
+    image: '/covers/fa-mn2.jpg',
+    width: 800,
+    height: 1132,
+    year: '2023',
+    tag: '#PersianEdition',
+    alt: {
+      ar: 'الغلاف الفارسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
+      en: "Persian book cover of 'مثل نور او (جلد ۲)' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24908760'
+  },
+  {
+    id: 'mohammadim-fa',
+    title: { ar: 'محمديم (فارسي)', en: 'کتاب محمدیم' },
+    image: '/covers/fa-muhammadim.jpg',
+    width: 800,
+    height: 1132,
+    year: '2024',
+    tag: '#PersianEdition',
+    alt: {
+      ar: 'الغلاف الفارسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
+      en: "Persian book cover of 'کتاب محمدیم' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24908866'
+  },
+  {
+    id: 'asrar-almihrab-fa',
+    title: { ar: 'أسرار المحراب (فارسي)', en: 'اسرار محراب' },
+    image: '/covers/fa-asrar.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#PersianEdition',
+    alt: {
+      ar: 'الغلاف الفارسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
+      en: "Persian book cover of 'اسرار محراب' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24918149'
+  },
+  {
+    id: 'qissat-tarawm-fa',
+    title: { ar: 'قصة تروم المسيحية (فارسي)', en: 'داستان ترُم مسیحی' },
+    image: '/covers/fa-trom.jpg',
+    width: 800,
+    height: 1132,
+    year: '2025',
+    tag: '#PersianEdition',
+    alt: {
+      ar: 'الغلاف الفارسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
+      en: "Persian book cover of 'داستان ترُم مسیحی' by Kareem Ashmawy"
+    },
+    zenodo: 'https://doi.org/10.5281/zenodo.24908930'
   }
 ];
 
@@ -739,11 +1022,11 @@ const MORE_PLATFORMS: { name: string; url: string; icon?: string }[] = [
 const TRANSLATIONS = {
   ar: {
     name: 'كريم عشماوي',
-    role: 'مؤلف ومفكر وباحث • خمسة كتب باثنتي عشرة لغة • مصري الجنسية • مقيم في المدينة المنورة',
+    role: 'مؤلف ومفكر وباحث • خمسة كتب بثلاث عشرة لغة • مصري الجنسية • مقيم في المدينة المنورة',
     nationality: 'مصري الجنسية',
     birth: 'مواليد 11 يوليو 1993 • نبروه - المنصورة',
     residence: 'مقيم في المدينة المنورة',
-    summary: 'مؤلف ومفكر وباحث مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب باثنتي عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
+    summary: 'مؤلف ومفكر وباحث مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب بثلاث عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
     books: 'المكتبة',
     blog: 'المدونة',
     radio: 'إذاعة القرآن',
@@ -766,7 +1049,7 @@ const TRANSLATIONS = {
     enlargeHint: 'انقر لتكبير الصورة',
     author: 'المؤلف: كريم عشماوي',
     morePlatforms: 'المزيد من المنصات',
-    libraryLangs: 'الكتب متوفرة باثنتي عشرة لغة',
+    libraryLangs: 'الكتب متوفرة بثلاث عشرة لغة',
     readZenodo: 'اقرأ الكتب مجانًا على Zenodo',
     arEditions: 'الإصدارات العربية',
     enEditions: 'الإصدارات الإنجليزية',
@@ -780,6 +1063,7 @@ const TRANSLATIONS = {
     hiEditions: 'الإصدارات الهندية',
     urEditions: 'الإصدارات الأردية',
     zhEditions: 'الإصدارات الصينية',
+    faEditions: 'الإصدارات الفارسية',
     zenodoDoi: 'الأرشفة المعتمدة · Zenodo DOI',
     orcidProfile: 'الملف الأكاديمي المعتمد ORCID'
   },
@@ -789,7 +1073,7 @@ const TRANSLATIONS = {
     nationality: 'Egyptian Nationality',
     birth: 'Born July 11, 1993 • Nabaruh, Mansoura',
     residence: 'Residing in Medina, KSA',
-    summary: 'Egyptian author, thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in twelve languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
+    summary: 'Egyptian author, thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in thirteen languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
     books: 'Library',
     blog: 'The Blog',
     radio: 'Quran Radio',
@@ -812,7 +1096,7 @@ const TRANSLATIONS = {
     enlargeHint: 'Click to enlarge image',
     author: 'Author: Kareem Ashmawy',
     morePlatforms: 'More Platforms',
-    libraryLangs: 'Books available in twelve languages',
+    libraryLangs: 'Books available in thirteen languages',
     readZenodo: 'Read the books free on Zenodo',
     arEditions: 'Arabic Editions',
     enEditions: 'English Editions',
@@ -826,6 +1110,7 @@ const TRANSLATIONS = {
     hiEditions: 'Hindi Editions',
     urEditions: 'Urdu Editions',
     zhEditions: 'Chinese Editions',
+    faEditions: 'Persian Editions',
     zenodoDoi: 'Official archive · Zenodo DOI',
     orcidProfile: 'Verified Academic Profile (ORCID)'
   }
@@ -834,8 +1119,8 @@ const TRANSLATIONS = {
 type BioLanguage = 'ar' | 'en' | 'tr' | 'es' | 'de' | 'fr' | 'el' | 'ru' | 'ja' | 'hi' | 'ur' | 'zh';
 
 const BIO_TEXT: Record<BioLanguage, string> = {
-  ar: 'مؤلف ومفكر وباحث مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب باثنتي عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
-  en: 'Egyptian author, thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in twelve languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
+  ar: 'مؤلف ومفكر وباحث مصري الجنسية، من مواليد 11 يوليو 1993 بمدينة نبروه في محافظة المنصورة، ومقيم في المدينة المنورة. مؤلف خمسة كتب بثلاث عشرة لغة، موثقة برقم إيداع دولي (DOI) على منصة Zenodo، وملفه الأكاديمي معتمد في ORCID. خواطر وتأملات عصرية للقرآن والسنة النبوية، العلم والإيمان.',
+  en: 'Egyptian author, thinker and researcher, born July 11, 1993 in Nabaruh (Mansoura), residing in Medina. Author of five books in thirteen languages, archived with international DOIs on Zenodo, with a verified ORCID academic profile. Modern reflections on the Quran, Sunnah, science, and faith.',
   tr: 'Mısırlı yazar, düşünür ve araştırmacı; 11 Temmuz 1993\'te Nabaruh\'ta (Mansura) doğdu, Medine\'de yaşıyor. On iki dilde beş kitabın yazarı; eserleri Zenodo platformunda uluslararası DOI numaralarıyla belgelenmiş olup akademik profili ORCID\'de doğrulanmıştır. Kur\'an, Sünnet, bilim ve iman üzerine çağdaş düşünce ve tefekkürler.',
   es: 'Autor, pensador e investigador egipcio, nacido el 11 de julio de 1993 en Nabaruh (Mansura), residente en Medina. Autor de cinco libros en doce idiomas, documentados con DOI internacionales en la plataforma Zenodo, con perfil académico verificado en ORCID. Reflexiones y contemplaciones contemporáneas sobre el Corán, la Sunna, la ciencia y la fe.',
   de: 'Ägyptischer Autor, Denker und Forscher, geboren am 11. Juli 1993 in Nabaruh (Mansura), lebt in Medina. Autor von fünf Büchern in zwölf Sprachen, dokumentiert mit internationalen DOI-Nummern auf der Plattform Zenodo, mit verifiziertem akademischem Profil auf ORCID. Zeitgenössische Betrachtungen und Reflexionen über Koran, Sunna, Wissenschaft und Glauben.',
@@ -2281,6 +2566,83 @@ export default function App() {
                 style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
               >
                 {BOOKS_ZH.map((book, i) => (
+                  <motion.div
+                    key={book.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08, duration: 0.5 }}
+                    className="snap-center w-48 sm:w-56 flex-shrink-0 bg-stone-900/80 border border-white/10 hover:border-gold/50 rounded-2xl p-3.5 transition-all duration-300 shadow-xl flex flex-col justify-between group cursor-pointer"
+                    onClick={() => setActivePreview({
+                      url: book.image,
+                      title: book.title[lang],
+                      year: book.year,
+                      tag: book.tag,
+                      alt: book.alt[lang],
+                      zenodo: book.zenodo,
+                      width: book.width,
+                      height: book.height
+                    })}
+                  >
+                    {/* Compact Natural Book Cover Image with Alt & Meta */}
+                    <div className="relative w-full h-56 sm:h-64 bg-black/90 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/40 transition-colors p-2 flex items-center justify-center mb-2.5">
+                      <img 
+                        src={book.image}
+                        width={book.width}
+                        height={book.height} 
+                        alt={book.alt[lang]} 
+                        title={`${book.title[lang]} - تأليف كريم عشماوي`}
+                        className="max-w-full max-h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        itemProp="image"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute top-2 right-2 p-1.5 rounded-full bg-black/80 text-gold border border-gold/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn size={12} />
+                      </div>
+                    </div>
+
+                    {/* Book Title, Year, and Tag */}
+                    <div className="flex flex-col gap-1 text-center">
+                      <div className="flex items-center justify-between px-1">
+                        <span className="text-[10px] font-black text-gold tracking-widest uppercase">{book.year}</span>
+                        <span className="text-[9px] text-white/40 flex items-center gap-1">
+                          <Tag size={10} />
+                          {book.id}
+                        </span>
+                      </div>
+                      <h3 className="text-base sm:text-lg font-black italic tracking-tighter uppercase text-white group-hover:text-gold transition-colors leading-tight">
+                        {book.title[lang]}
+                      </h3>
+                      <div className="text-[9px] text-gold/80 font-mono tracking-wider truncate mt-0.5">
+                        {book.tag}
+                      </div>
+                      <a
+                        href={book.zenodo}
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
+                      >
+                        <BookOpen size={10} />
+                        {t.zenodoDoi}
+                      </a>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+{/* Persian Editions Row */}
+            <div className="flex items-center gap-4 mt-6 mb-4">
+              <span className="text-[10px] font-black tracking-[0.3em] text-white/40 uppercase whitespace-nowrap">{t.faEditions}</span>
+              <div className="h-px bg-white/10 flex-grow" />
+            </div>
+            <div className="relative">
+              <div
+                className="flex overflow-x-auto gap-4 sm:gap-6 pb-6 pt-1 px-1 snap-x snap-mandatory scroll-smooth"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              >
+                {BOOKS_FA.map((book, i) => (
                   <motion.div
                     key={book.id}
                     initial={{ opacity: 0, x: 20 }}
