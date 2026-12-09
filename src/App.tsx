@@ -209,7 +209,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Onun Nûrunun Meseli 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24637849'
+    zenodo: 'https://doi.org/10.5281/zenodo.24637848'
   },
   {
     id: 'mathal-2-tr',
@@ -251,7 +251,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Esrâru'l-Mihrâb Kitabı' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24636558'
+    zenodo: 'https://doi.org/10.5281/zenodo.24636557'
   },
   {
     id: 'qissat-tarawm-tr',
@@ -282,7 +282,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'La parábola de su luz 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24869871'
+    zenodo: 'https://doi.org/10.5281/zenodo.24780917'
   },
   {
     id: 'mathal-2-es',
@@ -296,7 +296,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'La parábola de su luz 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24869752'
+    zenodo: 'https://doi.org/10.5281/zenodo.24785886'
   },
   {
     id: 'mohammadim-es',
@@ -310,7 +310,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24870430'
+    zenodo: 'https://doi.org/10.5281/zenodo.24797983'
   },
   {
     id: 'asrar-almihrab-es',
@@ -324,7 +324,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Asrar al-Mihrab' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24870645'
+    zenodo: 'https://doi.org/10.5281/zenodo.24791103'
   },
   {
     id: 'qissat-tarawm-es',
@@ -338,7 +338,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Trom del cristianismo' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24869575'
+    zenodo: 'https://doi.org/10.5281/zenodo.24780753'
   }
 ];
 
@@ -355,7 +355,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Das Gleichnis seines Lichts 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24869826'
+    zenodo: 'https://doi.org/10.5281/zenodo.24804362'
   },
   {
     id: 'mathal-2-de',
@@ -369,7 +369,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Das Gleichnis seines Lichts 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24870127'
+    zenodo: 'https://doi.org/10.5281/zenodo.24804360'
   },
   {
     id: 'mohammadim-de',
@@ -383,7 +383,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24865533'
+    zenodo: 'https://doi.org/10.5281/zenodo.24803482'
   },
   {
     id: 'asrar-almihrab-de',
@@ -397,7 +397,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Die Geheimnisse der Gebetsnische' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24895074'
+    zenodo: 'https://doi.org/10.5281/zenodo.24782631'
   },
   {
     id: 'qissat-tarawm-de',
@@ -411,7 +411,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Die Geschichte von Trom, dem Christentum' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24865164'
+    zenodo: 'https://doi.org/10.5281/zenodo.24777582'
   }
 ];
 
@@ -428,7 +428,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'La parabole de Sa lumière' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24893428'
+    zenodo: 'https://doi.org/10.5281/zenodo.24810805'
   },
   {
     id: 'mathal-2-fr',
@@ -442,7 +442,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'La parabole de Sa lumière 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24892081'
+    zenodo: 'https://doi.org/10.5281/zenodo.24867868'
   },
   {
     id: 'mohammadim-fr',
@@ -456,7 +456,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24892837'
+    zenodo: 'https://doi.org/10.5281/zenodo.24805556'
   },
   {
     id: 'asrar-almihrab-fr',
@@ -470,7 +470,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'Les secrets du mihrab' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24894349'
+    zenodo: 'https://doi.org/10.5281/zenodo.24805755'
   },
   {
     id: 'qissat-tarawm-fr',
@@ -484,7 +484,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'L\'histoire de Trom, le christianisme' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24894141'
+    zenodo: 'https://doi.org/10.5281/zenodo.24777725'
   }
 ];
 
@@ -501,7 +501,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Παραβολή του Φωτός Του' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24896237'
+    zenodo: 'https://doi.org/10.5281/zenodo.24866781'
   },
   {
     id: 'mathal-2-el',
@@ -515,7 +515,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Παραβολή του Φωτός Του 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24896812'
+    zenodo: 'https://doi.org/10.5281/zenodo.24867927'
   },
   {
     id: 'mohammadim-el',
@@ -529,7 +529,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Μουχαμαντίμ' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24895714'
+    zenodo: 'https://doi.org/10.5281/zenodo.24864195'
   },
   {
     id: 'asrar-almihrab-el',
@@ -543,7 +543,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Τα Μυστικά του Μιχράμπ' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24898505'
+    zenodo: 'https://doi.org/10.5281/zenodo.24869059'
   },
   {
     id: 'qissat-tarawm-el',
@@ -557,7 +557,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Η ιστορία του Τρομ, του Χριστιανισμού' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24895614'
+    zenodo: 'https://doi.org/10.5281/zenodo.24777883'
   }
 ];
 
@@ -574,7 +574,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of '彼の光の譬え 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905365'
+    zenodo: 'https://doi.org/10.5281/zenodo.24905364'
   },
   {
     id: 'mathal-2-ja',
@@ -588,7 +588,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of '彼の光の譬え 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905541'
+    zenodo: 'https://doi.org/10.5281/zenodo.24905540'
   },
   {
     id: 'mohammadim-ja',
@@ -602,7 +602,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'ムハンマディーム' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24899974'
+    zenodo: 'https://doi.org/10.5281/zenodo.24876330'
   },
   {
     id: 'asrar-almihrab-ja',
@@ -616,7 +616,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'ミフラーブの秘密' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905675'
+    zenodo: 'https://doi.org/10.5281/zenodo.24905674'
   },
   {
     id: 'qissat-tarawm-ja',
@@ -630,7 +630,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'トロム、キリスト教の物語' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24900023'
+    zenodo: 'https://doi.org/10.5281/zenodo.24869254'
   }
 ];
 
@@ -647,7 +647,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मथल नूरा' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24891065'
+    zenodo: 'https://doi.org/10.5281/zenodo.24884862'
   },
   {
     id: 'mathal-2-hi',
@@ -661,7 +661,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मथल नूरा 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24888588'
+    zenodo: 'https://doi.org/10.5281/zenodo.24885647'
   },
   {
     id: 'mohammadim-hi',
@@ -675,7 +675,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मुहम्मदीम' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24898620'
+    zenodo: 'https://doi.org/10.5281/zenodo.24876996'
   },
   {
     id: 'asrar-almihrab-hi',
@@ -689,7 +689,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मेहराब के असरार' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24898816'
+    zenodo: 'https://doi.org/10.5281/zenodo.24887592'
   },
   {
     id: 'qissat-tarawm-hi',
@@ -703,7 +703,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'त्रोम की कहानी, ईसाइयत' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24898745'
+    zenodo: 'https://doi.org/10.5281/zenodo.24778273'
   }
 ];
 
@@ -720,7 +720,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردو لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'اس کے نور کی مثال 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905813'
+    zenodo: 'https://doi.org/10.5281/zenodo.24905812'
   },
   {
     id: 'mathal-2-ur',
@@ -734,7 +734,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردو لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'اس کے نور کی مثال 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905888'
+    zenodo: 'https://doi.org/10.5281/zenodo.24905887'
   },
   {
     id: 'mohammadim-ur',
@@ -748,7 +748,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردو لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'محمدیم' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905764'
+    zenodo: 'https://doi.org/10.5281/zenodo.24905763'
   },
   {
     id: 'asrar-almihrab-ur',
@@ -762,7 +762,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردو لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'اسرارِ محراب' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24907779'
+    zenodo: 'https://doi.org/10.5281/zenodo.24907778'
   },
   {
     id: 'qissat-tarawm-ur',
@@ -776,7 +776,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'ترُوم کی کہانی، عیسائیت' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24871766'
+    zenodo: 'https://doi.org/10.5281/zenodo.24778613'
   }
 ];
 
@@ -793,7 +793,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '如同努拉' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24891676'
+    zenodo: 'https://doi.org/10.5281/zenodo.24877824'
   },
   {
     id: 'mathal-2-zh',
@@ -807,7 +807,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '如同努拉 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24885266'
+    zenodo: 'https://doi.org/10.5281/zenodo.24885265'
   },
   {
     id: 'mohammadim-zh',
@@ -821,7 +821,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '穆罕默迪姆' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24899856'
+    zenodo: 'https://doi.org/10.5281/zenodo.24876681'
   },
   {
     id: 'asrar-almihrab-zh',
@@ -835,7 +835,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '米哈拉布的奥秘' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24904290'
+    zenodo: 'https://doi.org/10.5281/zenodo.24904289'
   },
   {
     id: 'qissat-tarawm-zh',
@@ -849,7 +849,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '特罗姆的基督教故事' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24871914'
+    zenodo: 'https://doi.org/10.5281/zenodo.24778667'
   }
 ];
 
@@ -866,7 +866,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'مثل نور او (جلد ۱)' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24908955'
+    zenodo: 'https://doi.org/10.5281/zenodo.24906017'
   },
   {
     id: 'mathal-2-fa',
@@ -894,7 +894,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'کتاب محمدیم' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24908866'
+    zenodo: 'https://doi.org/10.5281/zenodo.24905976'
   },
   {
     id: 'asrar-almihrab-fa',
@@ -908,7 +908,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'اسرار محراب' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24918149'
+    zenodo: 'https://doi.org/10.5281/zenodo.24918148'
   },
   {
     id: 'qissat-tarawm-fa',
@@ -922,7 +922,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'داستان ترُم مسیحی' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24908930'
+    zenodo: 'https://doi.org/10.5281/zenodo.24907277'
   }
 ];
 
