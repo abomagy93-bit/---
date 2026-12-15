@@ -324,7 +324,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Asrar al-Mihrab' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24791103'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-es-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-es',
@@ -397,7 +397,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Die Geheimnisse der Gebetsnische' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24782631'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-de-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-de',
