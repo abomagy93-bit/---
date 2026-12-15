@@ -1066,6 +1066,7 @@ const TRANSLATIONS = {
     zhEditions: 'الإصدارات الصينية',
     faEditions: 'الإصدارات الفارسية',
     zenodoDoi: 'الأرشفة المعتمدة · Zenodo DOI',
+    zenodoPdf: 'الأرشفة المعتمدة · Zenodo PDF',
     orcidProfile: 'الملف الأكاديمي المعتمد ORCID'
   },
   en: {
@@ -1113,6 +1114,7 @@ const TRANSLATIONS = {
     zhEditions: 'Chinese Editions',
     faEditions: 'Persian Editions',
     zenodoDoi: 'Official archive · Zenodo DOI',
+    zenodoPdf: 'Official archive · Zenodo PDF',
     orcidProfile: 'Verified Academic Profile (ORCID)'
   }
 };
@@ -1778,7 +1780,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -1856,7 +1858,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -1933,7 +1935,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2010,7 +2012,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2087,7 +2089,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2164,7 +2166,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2241,7 +2243,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2318,7 +2320,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2395,7 +2397,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2472,7 +2474,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2549,7 +2551,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2626,7 +2628,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
@@ -2703,7 +2705,7 @@ export default function App() {
                         className="mt-1.5 inline-flex items-center justify-center gap-1 text-[9px] font-black tracking-[0.15em] uppercase text-gold/80 hover:text-gold border border-gold/25 hover:border-gold/60 rounded-full px-3 py-1 transition-all"
                       >
                         <BookOpen size={10} />
-                        {t.zenodoDoi}
+                        {book.zenodo.includes('/files/') ? t.zenodoPdf : t.zenodoDoi}
                       </a>
                     </div>
                   </motion.div>
