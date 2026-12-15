@@ -150,7 +150,7 @@ const BOOKS_EN: Book[] = [
       ar: 'الغلاف الإنجليزي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "English book cover of 'Parable of God's Light 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24572686'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-en-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-en',
@@ -164,7 +164,7 @@ const BOOKS_EN: Book[] = [
       ar: 'الغلاف الإنجليزي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "English book cover of 'Mohammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24572525'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-en-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-en',
@@ -178,7 +178,7 @@ const BOOKS_EN: Book[] = [
       ar: 'الغلاف الإنجليزي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "English book cover of 'Secrets of Al-Mihrab' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24572734'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-en-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-en',
@@ -192,7 +192,7 @@ const BOOKS_EN: Book[] = [
       ar: 'الغلاف الإنجليزي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "English book cover of 'The Christianization of Rome' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24572641'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-en-v0.pdf?download=1'
   }
 ];
 
@@ -209,7 +209,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Onun Nûrunun Meseli 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24637848'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-tr-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-tr',
@@ -223,7 +223,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Onun Nûrunun Meseli 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24637784'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-tr-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-tr',
@@ -282,7 +282,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'La parábola de su luz 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24780917'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-es-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-es',
@@ -296,7 +296,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'La parábola de su luz 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24785886'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-es-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-es',
@@ -310,7 +310,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24797983'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-es-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-es',
@@ -338,7 +338,7 @@ const BOOKS_ES: Book[] = [
       ar: 'الغلاف الإسباني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Spanish book cover of 'Trom del cristianismo' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24780753'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-es-v0.pdf?download=1'
   }
 ];
 
@@ -355,7 +355,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Das Gleichnis seines Lichts 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24804362'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-de-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-de',
@@ -369,7 +369,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Das Gleichnis seines Lichts 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24804360'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-de-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-de',
@@ -383,7 +383,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24803482'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-de-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-de',
@@ -411,7 +411,7 @@ const BOOKS_DE: Book[] = [
       ar: 'الغلاف الألماني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "German book cover of 'Die Geschichte von Trom, dem Christentum' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24777582'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-de-v0.pdf?download=1'
   }
 ];
 
@@ -428,7 +428,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'La parabole de Sa lumière' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24810805'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-fr-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-fr',
@@ -442,7 +442,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'La parabole de Sa lumière 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24867868'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-fr-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-fr',
@@ -456,7 +456,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'Muhammadim' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24805556'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-fr-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-fr',
@@ -470,7 +470,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'Les secrets du mihrab' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24805755'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-fr-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-fr',
@@ -484,7 +484,7 @@ const BOOKS_FR: Book[] = [
       ar: 'الغلاف الفرنسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "French book cover of 'L\'histoire de Trom, le christianisme' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24777725'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-fr-v0.pdf?download=1'
   }
 ];
 
@@ -501,7 +501,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Παραβολή του Φωτός Του' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24866781'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-el-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-el',
@@ -515,7 +515,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Παραβολή του Φωτός Του 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24867927'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-el-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-el',
@@ -529,7 +529,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Μουχαμαντίμ' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24864195'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-el-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-el',
@@ -557,7 +557,7 @@ const BOOKS_EL: Book[] = [
       ar: 'الغلاف اليوناني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Greek book cover of 'Η ιστορία του Τρομ, του Χριστιανισμού' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24777883'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-el-v0.pdf?download=1'
   }
 ];
 
@@ -574,7 +574,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of '彼の光の譬え 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905364'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-ja-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-ja',
@@ -588,7 +588,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of '彼の光の譬え 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905540'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-ja-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-ja',
@@ -602,7 +602,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'ムハンマディーム' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24876330'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-ja-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-ja',
@@ -616,7 +616,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'ミフラーブの秘密' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905674'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-ja-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-ja',
@@ -630,7 +630,7 @@ const BOOKS_JA: Book[] = [
       ar: 'الغلاف الياباني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Japanese book cover of 'トロム、キリスト教の物語' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24869254'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-ja-v0.pdf?download=1'
   }
 ];
 
@@ -647,7 +647,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मथल नूरा' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24884862'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-hi-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-hi',
@@ -661,7 +661,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मथल नूरा 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24885647'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-hi-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-hi',
@@ -675,7 +675,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मुहम्मदीम' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24876996'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-hi-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-hi',
@@ -689,7 +689,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'मेहराब के असरार' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24887592'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-hi-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-hi',
@@ -703,7 +703,7 @@ const BOOKS_HI: Book[] = [
       ar: 'الغلاف الهندي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Hindi book cover of 'त्रोम की कहानी, ईसाइयत' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24778273'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-hi-v0.pdf?download=1'
   }
 ];
 
@@ -720,7 +720,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردو لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'اس کے نور کی مثال 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905812'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-ur-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-ur',
@@ -734,7 +734,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردو لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'اس کے نور کی مثال 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905887'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-ur-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-ur',
@@ -748,7 +748,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردو لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'محمدیم' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905763'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-ur-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-ur',
@@ -776,7 +776,7 @@ const BOOKS_UR: Book[] = [
       ar: 'الغلاف الأردي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Urdu book cover of 'ترُوم کی کہانی، عیسائیت' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24778613'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-ur-v0.pdf?download=1'
   }
 ];
 
@@ -793,7 +793,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '如同努拉' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24877824'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-zh-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-zh',
@@ -807,7 +807,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '如同努拉 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24885265'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-zh-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-zh',
@@ -821,7 +821,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '穆罕默迪姆' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24876681'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-zh-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-zh',
@@ -835,7 +835,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '米哈拉布的奥秘' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24904289'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-zh-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-zh',
@@ -849,7 +849,7 @@ const BOOKS_ZH: Book[] = [
       ar: 'الغلاف الصيني لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Chinese book cover of '特罗姆的基督教故事' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24778667'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-zh-v0.pdf?download=1'
   }
 ];
 
@@ -866,7 +866,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'مثل نور او (جلد ۱)' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24906017'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-fa-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-fa',
@@ -880,7 +880,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'مثل نور او (جلد ۲)' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24954998'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-fa-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-fa',
@@ -894,7 +894,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'کتاب محمدیم' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24905976'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-fa-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-fa',
@@ -908,7 +908,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'اسرار محراب' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24918148'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-fa-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-fa',
@@ -922,7 +922,7 @@ const BOOKS_FA: Book[] = [
       ar: 'الغلاف الفارسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Persian book cover of 'داستان ترُم مسیحی' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24907277'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-fa-v0.pdf?download=1'
   }
 ];
 
@@ -939,7 +939,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب مثل نوره ١ - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Подобие Его света. Часть 1' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24950746'
+    zenodo: 'https://zenodo.org/records/25259044/files/MN1-ru-v0.pdf?download=1'
   },
   {
     id: 'mathal-2-ru',
@@ -953,7 +953,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب مثل نوره ٢ - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Подобие Его света. Часть 2' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24952261'
+    zenodo: 'https://zenodo.org/records/25259065/files/MN2-ru-v0.pdf?download=1'
   },
   {
     id: 'mohammadim-ru',
@@ -967,7 +967,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب محمديم - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Мухаммадим' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24950686'
+    zenodo: 'https://zenodo.org/records/25259103/files/MU-ru-v0.pdf?download=1'
   },
   {
     id: 'asrar-almihrab-ru',
@@ -981,7 +981,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'Тайны михраба' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24954424'
+    zenodo: 'https://zenodo.org/records/25258960/files/AS-ru-v0.pdf?download=1'
   },
   {
     id: 'qissat-tarawm-ru',
@@ -995,7 +995,7 @@ const BOOKS_RU: Book[] = [
       ar: 'الغلاف الروسي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Russian book cover of 'История христианства Трома' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24950610'
+    zenodo: 'https://zenodo.org/records/25259131/files/TR-ru-v0.pdf?download=1'
   }
 ];
 
