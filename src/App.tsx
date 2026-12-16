@@ -251,7 +251,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب أسرار المحراب - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Esrâru'l-Mihrâb Kitabı' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24636557'
+    zenodo: 'https://doi.org/10.5281/zenodo.25261413'
   },
   {
     id: 'qissat-tarawm-tr',
@@ -265,7 +265,7 @@ const BOOKS_TR: Book[] = [
       ar: 'الغلاف التركي لكتاب قصة تروم المسيحية - تأليف المفكر والباحث كريم عشماوي',
       en: "Turkish book cover of 'Trom Hristiyanlığının Hikâyesi' by Kareem Ashmawy"
     },
-    zenodo: 'https://doi.org/10.5281/zenodo.24948482'
+    zenodo: 'https://doi.org/10.5281/zenodo.25261417'
   }
 ];
 
